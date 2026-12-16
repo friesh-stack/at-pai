@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T12:06:29.452882+00:00",
+ "aktualisiert": "2026-12-16T12:21:27.367933+00:00",
  "meldungen": [
   {
    "titel": "Physical AI: 96 Prozent der befragten Unternehmen haben die Technologie strategisch verankert, doch nur 6 Prozent haben messbare Ziele definiert, KPMG AG Wirtschaftsprüfungsgesellschaft, Story",
@@ -37,6 +37,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Tesla Cybercab in Miami: Katze auf der Straße stoppt das Robotaxi",
+   "quelle": "Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1BhV2pRVWkxVTA3eDd6QWI2bERjQjFuZ3pDOVlVYU1NM1pMY05IR1plNkN3YmlIT3dFLVJuakVxQnFvcGxIODdYXzNhcTYxLVNCOWtfREFyenlIaXNMbUdXOC02a3Y2UTBlSVcyTEdKSHpqWVdDdWZCazcxSFBnQ3kySm1vWjR6NWhUVlBfTDRJb1RUSmNVR1djTHJLTGdWbUFSNlhnV0VuUQ?oc=5",
+   "datum": "2026-12-16T09:03:11+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Lutnicks Gegner ziehen vor brisanter Kongressanhörung die Daumenschrauben an",
    "quelle": "Bilanz",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazhhSU4zVlFnb1Y3c094NEtza1pwX1ZFN2NHV01KR0JjdXRKUGZjaGh4b1V3OC1FNldsY2Y5TmozS0M3UFpXTm8yX1VLUDFYSkhHS2FacHNTSEtGcjlFbTA1RmlHZXkzTFRySEozWktxd3NrQW82bU15VGJVc0Fld2RkZFRaQTVHelBVTjFQZVNOU1I0a2xTNVJUVG5oak01dFZ4TC0zT2V3dw?oc=5",
@@ -44,10 +51,31 @@
    "thema": "Handel"
   },
   {
+   "titel": "Nvidia stoppt China-Geschäft – und setzt Milliarden aufs Spiel",
+   "quelle": "wallstreetONLINE",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelNVVXhsR1QwZk4zQWFYR2dTZ0tLRE1aTE9JRGd6ZktvRFQtaW5WaGs5dU9ZTGZlOS0yTHVJb1R3TF93Mm1FelBIMzV6Z1RuMXhPVDNFQ3RzNmxDY3ZzcHI5QXdkY0FtNkVYT3dPNjJ6LWJfc3FiZVNLckhhdVFBUkkxeUt0U0dLSEhpa05va2I1cVQ2X01pd2d2b1hpVzI5bWdmWVdscjJHSVZqNGg4RjFlWGJlbWhRNGs5aGZwM0FKbGpjUjQw?oc=5",
+   "datum": "2026-12-16T07:34:37+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Nvidia-Skandal: Huang räumte weitere Affären mit Ausländerinnen ein",
+   "quelle": "Nau",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOWZzZ1VUazNsalZCa0xCam5JZ2pMMnlJZWxoYU9CcWw2dHZaS1hYN1ZHSjRzS1NoUkpjRGRncXFVZEV3Nm9FdUhna1QzTEJsQ0h6YWU1TFVwMEhsQkhBdUNzNjRJTVlSRmZqYk93VS1yVTBselNEd2lfZTA1a3I5Y1dxMFJ2elhYNkEwbHR0QVJzSEx1dHpnZENaUHBHMEpVY0tZMzRRTWFuSFIybzJF?oc=5",
+   "datum": "2026-12-16T07:14:49+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Roboterhund Spot von Boston Dynamics liefert jetzt Pakete bis zur Tür",
    "quelle": "Martin Cid Magazine",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDBDOVl3UWNiWDFKN2Fja2JGWXVKTUtvMHhQeVN3U19HQVpQQVJDOTNSaF9aS2tPUG5GeHpDZFZfcVZyT3dpY1hCc3E3VS11dXIyNHUzMFdiY1ZMZmZNc0JlcTROT2R2RTJQcFpjWDhZWDNTOU5BYkhnamhYOEhac2pTcHFpN3RhWVdZaEZnQkg4WVQxMUUyWnppSnpvUmd0MjJNenQtNndhaU1vU2c?oc=5",
    "datum": "2026-12-16T07:10:45+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "LG entwickelt ein Display, das Gesichtsausdrücke für humanoide Roboter erzeugen kann.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPc2czX0hjNlJrMjd6M1djQnJlbHlXX25sM1h2NS1xajBlOXVhQ3dFa1dNaFB1NU5uaHBzVUVXWEpDdmRMMVM4QnFBUml5dGFnRE1mZVFjM0FOYzRaVmRHQVdFNUdiQnQzc2xOVmFDTGRNLWVHMkVIM24tN1dKcVZVWjJjQ3pUdXZKNUtXMy0zRWp0aGc?oc=5",
+   "datum": "2026-12-16T05:16:35+00:00",
    "thema": "Roboter"
   },
   {
@@ -80,9 +108,23 @@
    "thema": "Handel"
   },
   {
+   "titel": "Warum Roboterpionier Ishiguro niemals ein Baby neben einen Humanoiden setzen würde",
+   "quelle": "Handelsblatt",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2tsVWdYUGN5cFJBaGhEME90MWw5VGZTRzBVTC01UXhJWFdUaXR2dGRxWmRFT21BekRjenl0dkdGLXM2WVhKa3Y0UHl6ZkNNYWRpMjNUSWI1ZktjaF9wT3Y1b0VDcEpidExRaUVKbkNyYkFsQlY2TFM4ZFNOWDZvemN4OUI0c0k0R1E2OTU5NllERE1JM202V2hXTG96QWhsTXo4WFhGeGIyaDRFVHNfVmZVM1FlcWtvbVhldWhDVGhSX0pySmtBTDVIQ05sZUhYdzlfOQ?oc=5",
+   "datum": "2026-12-16T03:00:09+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Man war ja nur im Zeltlager: Die AfD weigert sich, ihr Verhältnis zum Nationalsozialismus zu klären",
    "quelle": "Neue Zürcher Zeitung",
    "link": "https://www.nzz.ch/deutschland",
+   "datum": "2026-12-16T03:00:00+00:00",
+   "thema": "Österreich"
+  },
+  {
+   "titel": "Wie Europas Angst vor Rechenzentren China nützt",
+   "quelle": "Der Pragmaticus",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oMzk5QS1pbzFydTJyUEdYZzRJUzJUbmdhU3NTV2FleWl2NU54Ym9tSy1JV3liM0lWdWJDSm15Wm40akRNWl80am5MTVNRZUhEdG4tWV9MTzhLOENLTjM2T2MxMXpwbFdvRFpveG5JZ0ZXQQ?oc=5",
    "datum": "2026-12-16T03:00:00+00:00",
    "thema": "Österreich"
   },
@@ -165,17 +207,17 @@
    "text": "Laut Medienberichten hat Nvidia-Chef Jensen Huang in einer vertraulichen Anhörung im Geheimdienstausschuss des US-Abgeordnetenhauses weitere sexuelle Kontakte mit Frauen aus dem Ausland eingeräumt. Genannt werden eine Frau in Taiwan und eine aus Slowenien. Die Berichte stützen sich auf unterrichtete Personen. Der Zeitraum ist offen. Ein Sprecher Huangs sagte der New York Times, es gebe keinen Widerspruch zu seinen früheren Aussagen."
   },
   {
-   "titel": "Conference League 26/27: Spielplan und Termine – wann spielt der SC Freiburg?",
-   "quelle": "Augsburger Allgemeine via MSN",
-   "link": "https://www.msn.com/de-de/nachrichten/other/conference-league-2627-spielplan-und-termine-wann-spielt-der-sc-freiburg/ar-AA29mnmR",
-   "datum": "2026-12-15T23:43:45+00:00",
-   "thema": "Österreich"
-  },
-  {
    "titel": "Würden die Hannoveraner einen Roboter für den Haushalt mieten?",
    "quelle": "RND via MSN",
    "link": "https://www.msn.com/de-de/technik/k%C3%BCnstliche-intelligenz:/w%C3%BCrden-die-hannoveraner-einen-roboter-f%C3%BCr-den-haushalt-mieten/vi-AA2jEz8w",
    "datum": "2026-12-15T23:00:05+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Roboter lernt Zahnmedizin: Zahnarzt bildet humanoiden „Shiamo“ aus",
+   "quelle": "LokalKlick",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObnpIY240Y005MlVZZkJ6cG15aGRXV2Y5U0dXd2ZSSmk3VTVsZ1RWTHdpelNmMFJ3c1dILXRWSDNZNDZkTWY5amRHUm5uUkM3T29HSndVbzZndmUyTzVHSmpESDByR0VGZXpXbkRLRFB5VGtuWUNEdUlMTjd0bUppcEdFM1IzaEJueGlGaFNkdDNOWk0?oc=5",
+   "datum": "2026-12-15T21:46:58+00:00",
    "thema": "Roboter"
   },
   {
@@ -198,6 +240,13 @@
    "link": "https://www.kleinezeitung.at/artikel/41551311/kaerntner-stadt-bekommt-endlich-stolpersteine",
    "datum": "2026-12-15T21:00:00+00:00",
    "thema": "Österreich"
+  },
+  {
+   "titel": "Nvidia-Chef räumt mindestens zwei weitere Affären ein",
+   "quelle": "WELT via MSN",
+   "link": "https://www.msn.com/de-de/nachrichten/other/nvidia-chef-r%C3%A4umt-mindestens-zwei-weitere-aff%C3%A4ren-ein/ar-AA2jDuPa",
+   "datum": "2026-12-15T19:39:30+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Waymo-Robotaxis: Die CES-Keynote beginnt am 6. Januar um 3.30 Uhr",
@@ -231,6 +280,13 @@
    "thema": "Österreich"
   },
   {
+   "titel": "Das von VC für Hype-Zwecke hochgespielte „kleine Wunderkind der Physical AI“ macht kaum nennenswerte Fortschritte – Aktuelle Analyse",
+   "quelle": "36Kr",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVM3U2Z4ZHhicVZqV1RTZXRFNGQzRkZwZmczV3QyZllMTnJDa3FFVDVEWWdkRUZMQWRKako0c3lkdlE2cEVkN2xsSkU1OWxaWGlz?oc=5",
+   "datum": "2026-12-15T17:10:00+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "KI-Rechenzentren: So gravierend könnten die Folgen des Bau-Booms werden",
    "quelle": "netzpolitik.org",
    "link": "https://netzpolitik.org/2026/ki-rechenzentren-so-gravierend-koennten-die-folgen-des-bau-booms-werden/",
@@ -257,7 +313,8 @@
    "quelle": "derStandard.at",
    "link": "https://www.derstandard.at/story/3000000354236/anthropic-ceo-amodei-versteht-dass-wir-ki-modelle-nicht-verstehen",
    "datum": "2026-12-15T11:59:00+00:00",
-   "thema": "Roboter"
+   "thema": "Roboter",
+   "text": "Dario Amodei, Chef des KI-Unternehmens Anthropic, warnt laut Artikel regelmäßig davor, dass künstliche Intelligenz die Menschheit auslöschen könnte. Zugleich beschreibt er eine Zukunft, in der KI den Fortschritt eines ganzen Jahrhunderts in fünf bis zehn Jahren leisten würde. Gleichzeitig habe er überlegt, Menschen, die ihre Arbeit an KI verlieren, mit Videospielen ruhigzustellen. Der Text zeigt wiederholt Widersprüche in seinen Aussagen."
   },
   {
    "titel": "EU gibt grünes Licht für Teslas teilautonomes Fahrassistenzsystem",
@@ -305,6 +362,13 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Infineon will Milliarden mit KI verdienen",
+   "quelle": "Die Presse",
+   "link": "https://www.diepresse.com/41551191/infineon-oesterreich-will-milliarden-mit-ki-rechenzentren-verdienen",
+   "datum": "2026-12-15T06:59:00+00:00",
+   "thema": "Österreich"
+  },
+  {
    "titel": "Verkehr: 105 neue S-Bahnen für das Rhein-Main-Gebiet",
    "quelle": "ZEIT ONLINE",
    "link": "https://www.zeit.de/news/2026-12/15/105-neue-s-bahnen-fuer-das-rhein-main-gebiet",
@@ -313,10 +377,10 @@
   },
   {
    "titel": "KI-Rechenzentren beflügeln Umsatz von Infineon Austria",
-   "quelle": "KURIER via MSN",
-   "link": "https://www.msn.com/de-at/finanzen/nachrichten/ki-rechenzentren-befl%C3%BCgeln-umsatz-von-infineon-austria/ar-AA2jAGe7",
+   "quelle": "Kurier",
+   "link": "https://kurier.at/wirtschaft/rechenzentren-mikroelektronik-chips-halbleiter-infineon-austria-herlitschka/403213192",
    "datum": "2026-12-15T05:20:00+00:00",
-   "thema": "Rechenzentren"
+   "thema": "Österreich"
   },
   {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
@@ -335,6 +399,13 @@
    "text": "Die EU-Mitgliedstaaten haben am 15. Dezember 2026 mit qualifizierter Mehrheit für die EU-weite Zulassung von Tesla Assisted Driving gestimmt. Der Genehmigungsbeschluss steht noch aus. Das System ist in zwölf EU-Mitgliedstaaten verfügbar. Die Zulassung betrifft Fahrzeuge mit HW4 oder neuer. Ein Einführungstermin für Deutschland wurde nicht bekannt gegeben. Tesla nennt einen Abonnementpreis von 99 Euro im Monat."
   },
   {
+   "titel": "Tesla Assisted Driving: EU-Ausschuss stimmt Zulassung zu",
+   "quelle": "Tages-Anzeiger",
+   "link": "https://www.tagesanzeiger.ch/tesla-assisted-driving-eu-ausschuss-stimmt-zulassung-zu-772682726946",
+   "datum": "2026-12-15T04:30:00+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Doris Dörrie präsentiert neuen Kinofilm in Marktoberdorf",
    "quelle": "Kreisbote",
    "link": "https://www.kreisbote.de/lokales/kaufbeuren/doris-doerrie-praesentiert-neuen-kinofilm-in-marktoberdorf-94639961.html",
@@ -343,11 +414,39 @@
    "text": "Doris Dörrie stellt am Sonntag, 20. Dezember, um 19 Uhr in der filmburg in Marktoberdorf ihren neuen Film „Frau Winkler verlässt das Haus“ vor. Im Mittelpunkt steht eine frühere Schauspielerin, die nach einem Unfall auf Hilfe angewiesen ist. Die Krankenkasse stellt ihr einen Pflegeroboter zur Seite. Zwischen der 80-Jährigen und dem Roboter entwickelt sich eine unerwartete Freundschaft. Tickets gibt es unter info@filmburg.de oder telefonisch unter 08342/916-683."
   },
   {
+   "titel": "Siegmund wünscht sich Cybertruck als Dienstwagen",
+   "quelle": "Kronen Zeitung",
+   "link": "https://www.krone.at/4414768",
+   "datum": "2026-12-15T04:10:00+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Nvidia setzt Lieferung von KI-Chips nach China aus",
+   "quelle": "Kronen Zeitung",
+   "link": "https://www.krone.at/4414788",
+   "datum": "2026-12-15T04:07:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Studie: KI treibt Arbeitslosigkeit in der Schweiz hoch",
    "quelle": "Keystone-SDA via MSN",
    "link": "https://www.msn.com/de-ch/finanzen/nachrichten/studie-ki-treibt-arbeitslosigkeit-in-der-schweiz-hoch/ar-AA2jAOUE",
    "datum": "2026-12-15T02:19:31+00:00",
    "thema": "Pflege und Alltag"
+  },
+  {
+   "titel": "Nvidia setzt Lieferung mehrerer KI-Chips nach China aus",
+   "quelle": "trend.at",
+   "link": "https://www.trend.at/news/nvidia-setzt-lieferung-mehrerer-ki-chips-nach-china-aus",
+   "datum": "2026-12-15T02:11:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Tesla Cybercab: Elektroautobauer will autonomes Fahren stärken",
+   "quelle": "watson",
+   "link": "https://www.watson.ch/international/auto/803270079-tesla-cybercab-elektroautobauer-will-autonomes-fahren-staerken",
+   "datum": "2026-12-15T00:10:00+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Wirtschaftliche Engpässe, die beim Treffen zwischen den USA und China besprochen werden sollen.",
@@ -385,17 +484,17 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Darum sind Rechenzentren in Österreich „hochprofitabel“ und problematisch zugleich",
-   "quelle": "DiePresse.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEJQa2dYZlZ2dGd2V2RVdFl1U2FlUURZVEZIV25sTTdFMWRPR1BCazI4WHQ0ckVEem1CS0haZG5tRVJrUHh2QUpOZWxGM29fWmFIdllkZmdpTTlDdHZ5UEZqb3RFdVBQemdlUHJqUkNEUERKTFQwRnZ3VzhQZFhYVXZpLVJYLVJ5SVBiMmI5UFJJcEhnVGFQRFB1ZVJCb2lMbmx3cQ?oc=5",
-   "datum": "2026-12-14T19:00:00+00:00",
-   "thema": "Österreich"
-  },
-  {
    "titel": "Physical AI: Warum Milliarden in deutsche Robotik-Startups fließen",
    "quelle": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMm4waW9oTF9BQlVNUDlrM25ncFp2NFZNQUF6aWM5eUw3WGlyeXVReVdnclBiUGFFb2kwa1RXZHo4N2l3Vnl2bV9PcnZBWnlBWW56UTR5WDNFd0EwUm5saGY0YUI3d0NpX2dXRmtXcHNwckw1TDJuRlJXM091cDVGUkVQY3ZubzZZV0VobE5WdF8xMks1VGVFUDNVbTVMWHQ4ZTBSbHl4QXh5N2taUnc?oc=5",
    "datum": "2026-12-14T19:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "UBTECH Walker S3 unterstützt Einsatzkräfte bei Rettungsübung",
+   "quelle": "Tuningblog",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamdwSEtyVF9iZVYtb2xuMDQ1cGpnUEJzSkR0bzlEWVNkLW1Db3BBOXBpX3lndVU4UWNQbjllNUVBTWFuWV8tUWM2Z3JnMzZndzBkUFFXOFFwVXdXNTh2Q1RucXhZMnA3S3pvX29wMFUxN21OOVNsTkVLbUZLVEo5TG0wVUZjU0FhWFNfN080OVU?oc=5",
+   "datum": "2026-12-14T16:01:48+00:00",
    "thema": "Roboter"
   },
   {
@@ -434,6 +533,13 @@
    "thema": "Österreich"
   },
   {
+   "titel": "Darum sind Rechenzentren in Österreich „hochprofitabel“ und problematisch zugleich",
+   "quelle": "Die Presse",
+   "link": "https://www.diepresse.com/41548471/darum-sind-rechenzentren-in-oesterreich-hochprofitabel-und-zugleich",
+   "datum": "2026-12-14T12:09:00+00:00",
+   "thema": "Österreich"
+  },
+  {
    "titel": "Opinion: China Alone Means “a 40 to 50% Decline in Nvidia Profitability,” per George Noble. Estimates Don’t Show It",
    "quelle": "TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLU04bEc1QTI2eGNrRkRwYUM1UDNNY0ZJZ2swNmVTMndfYWVndFl5aEUxeDNJNXlzb0VOX1ZkaVVmdmpQdnQyNFZmeFRtc1M5N290MGNqN2RSSWJwdGZRV2FLUzhrUUthOGJtZzBpcl9wQUpjQzFXU1V2UXFIZVB1S1N1U1ZWR2NFbUFjcHZlU2RCa05OWktjMXBJcTR2VVNmRWFLdkdtVmpPalJ2V0Y5TTdIb3UxRkZKbXc3VGd6SENEaW9qNVRZbjJBNkpseW9JRXA0?oc=5",
@@ -455,6 +561,14 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Sauber ins neue Jahr: Amazon verkauft Roborock-Putzhelfer mit Rabatt",
+   "quelle": "kaufradar.spiegel.de",
+   "link": "https://kaufradar.spiegel.de/haushalt-kueche/sauber-ins-neue-jahr-amazon-verkauft-roborock-putzhelfer-mit-rabatt/",
+   "datum": "2026-12-14T08:00:00+00:00",
+   "thema": "Pflege und Alltag",
+   "text": "Der Saug- und Wischroboter Qrevo S Pro von Roborock steht bei Amazon an der Spitze der Saugroboter-Bestsellerliste und kostet aktuell 329,99 Euro. Das ist laut Artikel der beste Preis im Netz und 60 Euro weniger als im November. Der Saros 10R auf Platz zwei der Bestsellerliste kostet nun 548,99 Euro. Der Saros 20 kostet derzeit 799 Euro. Online-Preise schwanken."
+  },
+  {
    "titel": "“100% of Every Dollar” an AV Makes Leaves the City, Says Jason Calacanis. Robotaxi Caps Are Good News for Uber",
    "quelle": "TIKR.com",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2twdENvWUIyUFNibUE4RzJLMGZXczVjRmxNNGNJMXhDMzNnYTRsR24tQm43QmNvVzBMeFd6LW5nWi1QQ2tIakh3M2wwRy1IYUI2aXUxLWpOUmN3clJ0TVZRXzJZR1pvLWoxS0F4ZDB6dm9tVklQV2FCenpwWWc5ajlIWGhpYlR1NE5oVHNIXzU1QlMwTDFSZGpDYTNqLS1GUTZBZnlNeHY5U0pRVS16YlNLd0FNcVVNMjZ0NU9CeTF1SDNHSEVYd3hMMWFfaVk?oc=5",
@@ -462,12 +576,11 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Sauber ins neue Jahr: Amazon verkauft Roborock-Putzhelfer mit Rabatt",
-   "quelle": "kaufradar.spiegel.de",
-   "link": "https://kaufradar.spiegel.de/haushalt-kueche/sauber-ins-neue-jahr-amazon-verkauft-roborock-putzhelfer-mit-rabatt/",
-   "datum": "2026-12-14T08:00:00+00:00",
-   "thema": "Pflege und Alltag",
-   "text": "Der Saug- und Wischroboter Qrevo S Pro von Roborock steht bei Amazon an der Spitze der Saugroboter-Bestsellerliste und kostet aktuell 329,99 Euro. Das ist laut Artikel der beste Preis im Netz und 60 Euro weniger als im November. Der Saros 10R auf Platz zwei der Bestsellerliste kostet nun 548,99 Euro. Der Saros 20 kostet derzeit 799 Euro. Online-Preise schwanken."
+   "titel": "Wie lange kann ein Rechenzentrum das Stromnetz entlasten?",
+   "quelle": "TechZeitGeist Deutschland (Deutsch) via MSN",
+   "link": "https://www.msn.com/de-de/nachrichten/other/wie-lange-kann-ein-rechenzentrum-das-stromnetz-entlasten/ar-AA2jwnQv",
+   "datum": "2026-12-14T05:04:45+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "Parkkontrollen: „Scan-Cars“ in Vollbetrieb",
@@ -553,7 +666,8 @@
    "quelle": "derStandard.at",
    "link": "https://www.derstandard.at/story/3000000353451/wer-haftet-bei-ki-fehlern-neues-gesetz-soll-klarheit-bringen",
    "datum": "2026-12-13T03:11:00+00:00",
-   "thema": "Pflege und Alltag"
+   "thema": "Pflege und Alltag",
+   "text": "Der Entwurf für ein neues Produkthaftungsgesetz hat in Österreich den Ministerrat passiert. Er soll unter anderem Fragen zur Verantwortung für künstliche Intelligenz klären. Genannt werden ein Unfall eines autonomen Fahrzeugs durch fehlerhafte Software, eine falsche Entscheidung eines intelligenten Medizinprodukts und ein Brand nach einem mangelhaften Update eines vernetzten Haushaltsgeräts. Dabei stellt sich jeweils die Frage, wer haftet."
   },
   {
    "titel": "Spurensuche im Honigglas - Wo sammeln Bienen ihren Nektar?",
@@ -611,13 +725,6 @@
    "quelle": "NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUhzLXlHSE14N0xibTZobktyNEhkLThaWDk1dW9rSDBuelVhcFRDU0NSTDhtSVU1Wk9ETWRBYzVyWVVublU0Y1hyWTRKS1oxbk1FcFBGWE4zUEdGR092UWNHdnhNWmU4MTZtYlF0b0QyMFZNUHVoX1NWUW5CU1dZWTNGelZNQQ?oc=5",
    "datum": "2026-12-12T17:57:38+00:00",
-   "thema": "Roboter"
-  },
-  {
-   "titel": "AI46 unterzeichnet Absichtserklärung zum Aufbau einer Infrastruktur für Daten zur physischen KI in Jordanien",
-   "quelle": "Unite.AI",
-   "link": "https://www.unite.ai/de/ai46-signs-mou-to-build-jordans-physical-ai-data-infrastructure/",
-   "datum": "2026-12-12T16:00:00+00:00",
    "thema": "Roboter"
   },
   {
@@ -734,11 +841,32 @@
    "thema": "Pflege und Alltag"
   },
   {
+   "titel": "PAW Patrol - Helfer auf vier Pfoten",
+   "quelle": "tele.at",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2FCS21IdmIybjFGd2FQNkd6MjY4clJBQlZyaGFzeEVsa3FkNFFKY09hS2JwY3h6V29nQmNjZzhHVXM4X09ZMS1pMXM3Z3JWZW1CaEpsRTZJS0hVamc1LTNnbWM5WXpZbEpjVE5CV1JySDBvd1ZkUWtHbTBmeWlOQkNreGMxam83LXVWMGlFNjBlX1I2Q0NlN0lsMjFGMy02dTE4?oc=5",
+   "datum": "2026-12-12T03:09:57+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Hier wird aus einem Steinbruch ein KI-Zentrum: Wird Vorarlberg das nächste Silicon Valley?",
    "quelle": "Südkurier",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNenpXbHhRYlFnXzFnb1RRTjU3NWZNSzBoOGlXMlM2SVR2andxMEdhNmpGd0ZSREltN2Z1Y0tTZlZGaG5vYXJhM2FuYkVTNGtoWGYtdlhCYlJQaDMzRUNnVmk1WU1yRmlvaG5RbmRHZXd1b01wSnBxY29nNkdrTnNlcjVNeEZRaGZib0t1SU9aRzhfbld4b00xZ2V4UnpVZGtNNktKVDZYcnF4a3NQd1ZMa2dSZUVab0FiOEllUjgxekVHbzlqS3Z4UHFsUUU0OFhWc1hmRg?oc=5",
    "datum": "2026-12-12T03:01:17+00:00",
    "thema": "Österreich"
+  },
+  {
+   "titel": "Frauen leisten Gros der häuslichen Pflege von Angehörigen",
+   "quelle": "derStandard.at",
+   "link": "https://www.derstandard.at/story/3000000353843/231000-pflegende-angeh246rige-sind-pensionisten",
+   "datum": "2026-12-12T00:00:00+00:00",
+   "thema": "Pflege und Alltag"
+  },
+  {
+   "titel": "Viettel präsentiert seine KI-Infrastruktur auf der Internationalen Verteidigungsausstellung.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2pjV2xlbWpoTEVvMnRsRUZOQTVtcGd2cjNWN083UlhMeHZNYVdiUDBoNkU1MzFBNzl1Q2xfNVBpcjFfX09ScS15Q3pGZW5DZnpaeHNla3lsbS1IakdOVTRCVXFJRk1TS3ExQW5Kc29pMmx0amtYbWYyVFBzd2puVTN3bGxWVkJOTTdYUWtpV0YxUQ?oc=5",
+   "datum": "2026-12-11T22:25:45+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "Uber und Lyft: Robotaxi-Konkurrenz in den USA",
@@ -804,6 +932,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Karman Industries nimmt in einer Serie-B-Finanzierungsrunde 320 Mio. $ bei einer Bewertung von 1,6 Mrd. $ auf, um die Produktion von HPUs auszubauen",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXZBdl9ZV0hlaGx4UnVDM3VoUDRZR1dRN0J0OVhPYnZXT05XMi0zdVRWejFQdXFhbVl3RTNvNlNXT25wX0w4TWY0WWFUd1JuZVo3UTFyUldfR0xHWlFIVU1mSmdyR05CWTRfU0h1LVR4eV9xSHhfLU1YUkpsQVVueGFqZ3ZCM2dOM0t6d0N6bmxweG1zVy1DYUpxdw?oc=5",
+   "datum": "2026-12-11T14:26:04+00:00",
+   "thema": "Rechenzentren"
+  },
+  {
    "titel": "Kein Fahrer, gleicher Preis: Motional-Robotaxis rollen bei Uber in Las Vegas an 🚕",
    "quelle": "Korean Car Blog",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2E3eHFZVW1sSGdzQ0lYNE9FRTdIWnRvdXAwclZOQmZrU2R1WnV0dEpRSWpxYkVvRHozcHcyWmhiTVdZUjY3MVdsd1I3Zkl2ZTRUUkJqVktKa0xoMkVCd083c0lWLUJuWm9KaHl6bFJVejNLdTZUd3VxOVJJSTlWVEROaHktcDBkazVkaQ?oc=5",
@@ -816,6 +951,13 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU3RwVElKYWVOcnZQV3psYmtpRGRuMklOQmhFZTd3WEJiWlNqM3gtcl9SLURNWWNTSkE2bEROV3hWWjVjdy1UMkg1NTlWUWt6X3Y5SE1kbVJERDFqREllR05heWVwbTdHUlNYeURaS1ViaHNYUTk4UW5BX3h6N3lVRGtrdHcyRmM?oc=5",
    "datum": "2026-12-11T13:06:13+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Texanischer Netzbetreiber disqualifiziert nach Prüfung 18 KI-Rechenzentrumsprojekte",
+   "quelle": "Quartz auf Deutsch",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVldnUnJDb1FFVVc2NDhtVXpxYUtSS19RVHA2Sm5yY29GVG9ULUJENUxmNURCZjJsd0lCMk1fWWdSRDZRakJnVENsR1U3NXlJVFByTVV6aUNKOVpUV0p5TVAySmdJajdhWHpfVWR0eFBtY2Y0T1hIN3NBbF9VMFVYLQ?oc=5",
+   "datum": "2026-12-11T12:55:27+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "Texas stoppt jedes zehnte Rechenzentrumsprojekt",
@@ -1038,6 +1180,13 @@
    "thema": "Handel"
   },
   {
+   "titel": "Nvidia-Affäre: Wie die KI-Chips trotz Sanktionen nach China gelangen",
+   "quelle": "Spiegel",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblE4RTRuTWNDZ2JVamhJMXNHZ1ZWVFJpSHBwaWNXVFczYlk2bVBQU2Q1RlRjTzdtVDlFWTdZVFhMeU1KQmkyTVZBa1JORnNLeXhiYUtGNHJ1dE1UcVFVY19MM0JnM3VoSEVScThuemdBYWRkMUJNVk8yTENPbUtoQ0FReFRCcjFMdjJqVXBYWVl5ZnNkUzA3VkdrQU11Ylp2TkNpTU92bWRxNEQzUXVDY3lFX3hGbmlUWHByVlpfdmJqZlJDVHBNclc3d2FhS3BjZ2s4akctQk0?oc=5",
+   "datum": "2026-12-10T12:00:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Humanoide Roboter könnten periphere Logistikstandorte aufwerten",
    "quelle": "Institutional Money",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmlDWWFRRE5BZ3pNbEl2bnhqTFhmRUFROWtmaHFhMThCRTFrTzFzZnZlZEhzV0ZYQUdsNEhXRlktU1ZSRlh0SWdJM1FqSk5jRUl1R2E0Z1pKUGl5dDVXU1JSMTE4NmpTOHpkaFNDVkREbmpHMUFrSEwyOEdqaVdGbi1qY3JLQWJqb1E0cHNOMWVlaktHZ1BjbW8tRmM2eHJqZ04zMg?oc=5",
@@ -1071,13 +1220,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGpyQ2J4eDVFaUFDUDZHcEw1NXh5RHFtdmd1VmNwNi1fT3h2RDY1X2V3MVFaVDYwVS1iT0ZQSDRSSm93WWpscFhuamttZV80QjFDT2J2UEVnQ09UN09iVjl2bU0tTnFLcGdJYm1hOS15MDhVci1SdGxUaVhVQVlSYlE0ZFdxQ19BSGpIOUFDV2FYdjFKRnRjc2lRZ3loVXJ5ZndyamZ1SFRWMzE3clAxZ29VUmV3Z2JhY1NvXy16SG5OdXpU?oc=5",
    "datum": "2026-12-10T08:00:00+00:00",
    "thema": "Rechenzentren"
-  },
-  {
-   "titel": "Nvidia-Affäre zieht Konsequenzen: Warum China ein KI-Rückstand droht",
-   "quelle": "FAZ.NET",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/nvidia-affaere-zieht-konsequenzen-warum-china-ein-ki-rueckstand-droht-201754902.html",
-   "datum": "2026-12-10T06:28:00+00:00",
-   "thema": "Handel"
   },
   {
    "titel": "Roboter sollen dem Menschen immer ähnlicher werden",
@@ -1176,6 +1318,13 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdWx0ancxdU4ybEJZZ0xtblZBd1VYOGdfektYOXFMR25DUEhkT2hqS1prR0txdTdwUWJHd1lVTVZKX29NZFVyeGk4UlV2S0w1ZGEySm1OeThhUnQ3Mkx2OHhoQTRyNzZtd0dadURRaFZUTXZlLWtXOXN5SEVvZnhkWU1WRng3cTQxZVlEd292Zm84Z2RNRTR6T0tXQUFVLUEtWUVMQndhS0dDV1lkbFFKWnRraDhCREQ0emhNdzhiWHhlVDBzX2FqYjg4bUhIODFOZXptaWt6Nk9IUVdmSEFVUHdRR3l6eDQ?oc=5",
    "datum": "2026-12-09T16:00:00+00:00",
    "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Nvidia: Huang verdient nur noch 1 Dollar! Bilanz-Eklat abgewendet! Gravierende Mängel!",
+   "quelle": "DER AKTIONÄR",
+   "link": "https://www.deraktionaer.de/artikel/medien-ittk-technologie/nvidia-huang-verdient-nur-noch-1-dollar-bilanz-eklat-abgewendet-gravierende-maengel-20466508.html",
+   "datum": "2026-12-09T15:04:00+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Autonomes Fahren: Bilger will Geschäft mit autonomen Autos erleichtern",
