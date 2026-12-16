@@ -10,6 +10,10 @@
    "ceid": "AT:de",
    "themen": [
     {
+     "thema": "Österreich",
+     "suche": "(Roboter OR \"autonomes Fahren\" OR Rechenzentrum OR Robotaxi) (Österreich OR Wien OR Graz OR Linz)"
+    },
+    {
      "thema": "Roboter",
      "suche": "\"humanoider Roboter\" OR \"humanoide Roboter\" OR \"Physical AI\" OR Roboterhund"
     },
@@ -23,7 +27,7 @@
     },
     {
      "thema": "Handel",
-     "suche": "Exportkontrolle Chips OR Nvidia China Zoll OR Roboter Zoll"
+     "suche": "\"Nvidia\" China OR Exportkontrollen OR \"KI-Chips\" China"
     },
     {
      "thema": "Pflege und Alltag",
