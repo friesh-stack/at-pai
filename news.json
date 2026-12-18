@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T11:06:49.417419+00:00",
+ "aktualisiert": "2026-12-18T11:38:17.732962+00:00",
  "meldungen": [
   {
    "titel": "Die US-Politik zum Verkauf von Nvidia-Chips nach China hat sich wiederholt geändert.",
@@ -92,7 +92,7 @@
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
    "thema": "Handel",
-   "text": "Im Streit um den Schmuggel von KI-Chips von Nvidia nach China widersprach Justizminister Todd Blanche dem Handelsminister Howard Lutnick. Dieser hatte im Senat eine baldige Anklage gegen eine frühere Managerin der Firma Megaspeed erwartet, Blanche erklärte jedoch, er habe dies nicht autorisiert. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Aktie des Konzerns stieg um zwölf Prozent. Senatoren beider Parteien kritisierten Lutnick."
+   "text": "Im Skandal um geschmuggelte KI-Chips von Nvidia nach China gibt es Streit in der US-Regierung. Handelsminister Howard Lutnick sagte im Senat, er erwarte bald eine Anklage gegen die frühere Megaspeed-Managerin Alice Huang. Justizminister Todd Blanche widersprach dem. Lutnick entlastete Nvidia-Chef Jensen Huang, der laut ihm keine Gefahr für die nationale Sicherheit sei. Die Nvidia-Aktie legte um zwölf Prozent zu."
   },
   {
    "titel": "UBTech im Jahr 2026: Aufholjagd gegenüber Konkurrenten und Herausforderung durch branchenübergreifende Quereinsteiger im Robotik-Markt",
@@ -152,6 +152,13 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Liebherr-Werk profitiert vom globalen Rechenzentrum-Boom - Vorarlberg heute vom 17.12.2026",
+   "quelle": "ORF ON",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPek1KM0s1WjhxOFpTZGRiMzUzUVFFZW54WWVFeG1OQWRnWk9BS2RPRFp3NUNNTlVFQmVLa3M1VGlBbzBEMHdydHVabXZUUU54OUtnaGpNM1B0cnRuYkpNbWFBUm1IUWstUFlXektqaXdiaXZLRDdZY0daU2xmRzV6cmlDTVNXVlVFQU90cG9RdE40b3FRa09xT25WOFNMRF9aQ2F4NTdGdlpDMm95SDZ1ZDlYZEhUV0h0dnF2ZU5ham51aWQ3eHg0?oc=5",
+   "datum": "2026-12-17T18:32:34+00:00",
+   "thema": "Österreich"
+  },
+  {
    "titel": "SNU und LG Electronics planen gemeinsames Forschungszentrum für physische KI",
    "quelle": "Unite.AI",
    "link": "https://www.unite.ai/de/snu-and-lg-electronics-plan-physical-ai-joint-research-center/",
@@ -160,11 +167,35 @@
    "text": "Die Seoul National University und LG Electronics planen ein gemeinsames Labor für physische KI. Die Forschung soll 2027 beginnen und den humanoiden CLOiD-Roboter von LG als gemeinsame Plattform nutzen. Geplant ist eine nachgebildete Wohnumgebung mit Wohnzimmer, Küche und Abstellbereichen, in der Video-, Audio- und Bewegungsdaten erfasst werden sollen. Die Absichtserklärung unterzeichneten Cho Kyu-jin und Song Si-yong."
   },
   {
-   "titel": "Hitachi CM übernimmt das Unternehmen für autonomes Fahren DeepX",
-   "quelle": "Power Progress",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlIxSUU2UDUwZ2JlTUExM2QycXlCNXhZRGNqN01rd1llNHY5cGVuSXVwcTZEQW1IcmdiQzI0LVpJWGx0OVR4QTdvZElZemRQRldPakE4YllHbXR0SE0tbE9jdzlVak9yWk9RX3lCbHB4azFvN092ODlvMFBZTFFjRVRvMHc5RGJwUklpcHdSSTdtR1g0djdJTDloVU5pVkJBWGNEVHZWUkV6akRNTlA4TnBQdzZpVnJQ?oc=5",
-   "datum": "2026-12-17T17:59:55+00:00",
-   "thema": "Selbstfahrend"
+   "titel": "Einblicke in Raum und Zeit: Geboren für Physical AI – Erdvorhersage führt den epochalen Billionen-Markt an",
+   "quelle": "36Kr",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mb2t3aHlBV1RYUklkMnd0YTlfQlp5ZGtRWTFNR0VFYW9BRXlfdVFkU2hZel9UN29MOXdvX3ptVzktUmZtdGJPUU9USlpSNFVGd19z?oc=5",
+   "datum": "2026-12-17T17:04:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen",
+   "quelle": "heise online",
+   "link": "https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html",
+   "datum": "2026-12-17T16:00:00+00:00",
+   "thema": "Handel",
+   "text": "US-Senatoren wollen im Zuge der Nvidia-Skandale weitere Personen befragen. Eingeladen sind Chefjurist Tim Teter, der für Exportkontrollen zuständige Staatssekretär Jeffrey I. Kessler sowie mehrere Vorstandsmitglieder des Chipkonzerns, darunter Harvey Jones, Suzanne Johnson, Stephen Neal und John Dabiri. Sie sollen im Januar freiwillig unter Eid öffentlich aussagen. Weitere Vorstände sind zu nichtöffentlichen Befragungen eingeladen, deren Protokolle veröffentlicht werden können."
+  },
+  {
+   "titel": "Cybercab am Strand von Miami: Nutzlos rollen wir in die Zukunft",
+   "quelle": "Süddeutsche Zeitung",
+   "link": "https://www.sueddeutsche.de/kultur/tesla-cybercab-autonomes-fahren-miami-strand-li.3597858",
+   "datum": "2026-12-17T14:04:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Ein Tesla-Robotaxi vom Typ Cybercab ist am Mittwoch in Miami Beach auf einen Fußgängerweg gefahren. Laut einem Augenzeugen fuhr es in Fahrradtempo, Fußgänger flüchteten. Ein Mann stellte sich mit seinem Fahrrad vor das Auto, bis es anhielt. Ein Tesla-Mitarbeiter steuerte es danach mit Polizeibegleitung zurück auf die Straße. Ein EU-Fachausschuss empfiehlt Teslas Fahrassistenzsystem in Europa zuzulassen."
+  },
+  {
+   "titel": "Brandenburg: Wie ein Roboterhund Kinder im Krankenhaus beruhigt",
+   "quelle": "rbb24",
+   "link": "https://www.rbb24.de/panorama/beitrag/2026/12/brandenburg-tier-hund-roboter-robodog-therapiehund-medizin-kinder.html",
+   "datum": "2026-12-17T13:59:00+00:00",
+   "thema": "Roboter",
+   "text": "Auf der Kinderstation des Uniklinikums Brandenburg an der Havel wird ein Roboterhund mit Sensoren und Kameras getestet. Emmanuel Kitzelmann von der Technischen Hochschule Brandenburg hat ihn mitprogrammiert. Der Roboter kann Gesichtsausdrücke imitieren und mit Kindern sprechen. Ein vierjähriges Mädchen nach einem kleinen Eingriff nutzt ihn zur Ablenkung. Chefarzt Carlos Reck sagt, Ablenkung könne Schmerzen und Stress verringern."
   },
   {
    "titel": "Über sechs Jahre Wartezeit auf Strom: Alternde Netze bremsen Europas neue KI-Rechenzentren",
@@ -204,14 +235,6 @@
    "thema": "Österreich"
   },
   {
-   "titel": "Nvidia: Huangs Ex-Geliebte Alice Huang soll angeklagt werden",
-   "quelle": "Euronews Deutsch",
-   "link": "https://de.euronews.com/2026/12/17/nvidia-huang-ex-geliebte-alice-huang-soll-angeklagt-werden",
-   "datum": "2026-12-17T09:55:00+00:00",
-   "thema": "Handel",
-   "text": "US-Handelsminister Howard Lutnick sagte vor dem Bankenausschuss des Senats, er rechne bald mit Anklagen gegen eine chinesische Geschäftsfrau und einen Geschäftspartner. Die Untersuchung betrifft den Weg von Nvidia-KI-Chips nach China. Senatoren prüfen, ob das Handelsministerium den Verkauf erleichterte, obwohl Exportkontrollen dies verhindern sollen. Peking weist den Verdacht zurück, die Frau sei eine chinesische Spionin."
-  },
-  {
    "titel": "Alice Huang und ihr Ehemann werden angeklagt",
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4418141",
@@ -231,14 +254,16 @@
    "quelle": "Schweizer Radio und Fernsehen (SRF)",
    "link": "https://www.srf.ch/news/international/anhoerung-im-us-senat-handelsminister-anklage-gegen-geliebte-von-nvidia-chef-geplant",
    "datum": "2026-12-17T07:42:00+00:00",
-   "thema": "Handel"
+   "thema": "Handel",
+   "text": "Handelsminister Lutnick sagte in einer Senatsanhörung, eine frühere Managerin des in Singapur ansässigen Nvidia-Kunden Megaspeed und ihr Geschäftspartner würden bald angeklagt. Megaspeed wird von US-Behörden verdächtigt, Technik mit Nvidia-Chips entgegen Verkaufsverboten nach China umgeleitet zu haben. Nvidia stoppte nach eigenen Angaben Verkäufe an die Firma, nachdem Kisten nicht geöffnet werden durften. Laut Nvidia lieferten eigene Untersuchungen keine Belege für Schmuggel."
   },
   {
    "titel": "Hirnforscher trifft Roboterbauer: Flughafen Wien lädt zum Innovationsauftakt 2027",
    "quelle": "NEWS.AT",
    "link": "https://www.news.at/corporate/flughafen-wien-innovationsauftakt-2027-ki-robotik",
    "datum": "2026-12-17T07:15:00+00:00",
-   "thema": "Österreich"
+   "thema": "Österreich",
+   "text": "Der Flughafen Wien lädt am 12. Jänner 2027 zum Innovationsauftakt ins Vienna Airport Conference & Innovation Center ein. Neurobiologe Bernd Hufnagl hält die Keynote. Albert Ortig von NXAI und Lisa Emme von Inversion Lab sprechen über die nächste KI-Generation. In einer weiteren Runde geht es um Robotik und autonome Systeme. Zudem vergibt der Flughafen seinen Innovationspreis 2026."
   },
   {
    "titel": "Falsche Jobs, echte Front: Wie Russland mit KI weltweit Soldaten ködert",
@@ -253,7 +278,7 @@
    "link": "https://www.welt.de/regionales/hamburg/article6b23f4152864999b0c26ab4a/zwoelf-millionen-euro-ausgegeben-hamburg-beendet-prestigeprojekt-zum-autonomen-fahren.html",
    "datum": "2026-12-17T07:13:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Hamburg beendet das Forschungsprojekt ahoi vorzeitig zum 31. Dezember 2026. Die Verkehrsbetriebe VHH nennen als Grund, dass der österreichische Hersteller eVersum die bestellten selbstfahrenden Kleinbusse nicht liefern kann. Rund zwölf Millionen Euro wurden bereits ausgegeben, im Einsatz ist bislang kein Fahrzeug. Die CDU kritisiert den Senat. Ihr Sprecher Philipp Heißner macht Verkehrssenator Anjes Tjarks persönlich für das Scheitern verantwortlich."
+   "text": "Das Forschungsprojekt ahoi wird vorzeitig zum 31. Dezember 2026 beendet. Nach Angaben der Verkehrsbetriebe Hamburg-Holstein kann der Hersteller eVersum die bestellten selbstfahrenden Kleinbusse nicht rechtzeitig liefern. Rund zwölf Millionen Euro sind bereits ausgegeben, das Projekt war mit insgesamt rund 37 Millionen Euro ausgestattet. Nach Einschätzung der VHH fehlen für den autonomen Betrieb nach Level 4 benötigte Bauteile."
   },
   {
    "titel": "Rechenzentren: Sind zwei Teelöffel Wasser je KI-Anfrage viel?",
@@ -283,7 +308,7 @@
    "link": "https://invidis.de/2026/12/ma-samsung-investiert-145-milliarden-in-kuehlung-von-ki-rechenzentren/",
    "datum": "2026-12-17T03:50:00+00:00",
    "thema": "Rechenzentren",
-   "text": "Samsung will den US-Kühlungsspezialisten Modexus Solutions für 14,5 Milliarden US-Dollar übernehmen, seine bislang größte Übernahme. Modexus soll Samsungs Geschäft mit der Kühlung von Rechenzentren in Nordamerika aufbauen. Das Unternehmen aus Wisconsin liefert Luft- und Flüssigkeitskühltechnologien an Hyperscaler. Der Abschluss wird für Mitte 2027 erwartet, vorbehaltlich der Zustimmung von Aktionären und Behörden. Die Übernahme ist Teil der Ausrichtung auf KI-Infrastruktur."
+   "text": "Samsung will den US-Kühlungsspezialisten Modexus Solutions für 14,5 Milliarden US-Dollar übernehmen. Die Firma liefert Luft- und Flüssigkeitskühlung an Rechenzentren großer Betreiber. Samsung erklärt, KI-Infrastruktur solle damit ins Zentrum seines Wachstums rücken. Der Abschluss wird für Mitte 2027 erwartet, vorbehaltlich der Zustimmung von Aktionären und Behörden. Samsung Heavy Industries plant schwimmende KI-Rechenzentren, ein 100-Megawatt-Projekt in Texas soll Mitte 2028 starten."
   },
   {
    "titel": "TeraWulfs teure AI-Wette belastet Anthropic und Google",
@@ -322,7 +347,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla geriet in Miami Beach in Florida auf eine Strandpromenade. Spaziergänger und Jogger mussten ausweichen, bis ein Zeuge sich mit seinem Fahrrad in den Weg stellte und das Auto anhielt. Die Polizei warnte, es hätte tragisch enden können. Laut Polizei war die Firma kooperativ. Ein Tesla-Mitarbeiter steuerte den Wagen manuell weg. Tesla äusserte sich zunächst nicht."
+   "text": "Ein fahrerloses Robotaxi des Herstellers Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen, bis ein Augenzeuge sich mit seinem Fahrrad in den Weg stellte und das Auto anhielt. Ein Polizeisprecher sagte, es hätte tragisch enden können. Laut Polizei sollte Tesla die Promenade in den Navigationskarten sperren."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -367,8 +392,7 @@
    "quelle": "SWI swissinfo.ch",
    "link": "https://www.swissinfo.ch/ger/teslas-cybercab-robotaxi-verirrt-sich-in-fussg%c3%a4nger-promenade/92556925",
    "datum": "2026-12-16T23:09:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Robotaxi vom Typ Cybercab des Herstellers Tesla ist in Miami Beach auf eine Strandpromenade für Fußgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, es hätte jemand erfasst werden können. Tesla äußerte sich zunächst nicht."
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
@@ -1015,13 +1039,6 @@
    "thema": "Österreich"
   },
   {
-   "titel": "Umfrage: Europäer stehen Teslas Fahrassistenzsystem skeptisch gegenüber",
-   "quelle": "ecomento.de",
-   "link": "https://ecomento.de/2026/12/14/europaeer-stehen-teslas-fahrassistenzsystem-skeptisch-gegenueber-umfrage/",
-   "datum": "2026-12-14T00:29:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Volkswagen entwickelt mit Technologiepartnern maßgeschneiderte Chips für künftige Fahrzeuge",
    "quelle": "ecomento.de",
    "link": "https://ecomento.de/2026/12/14/volkswagen-entwickelt-mit-technologiepartnern-massgeschneiderte-chips-fuer-kuenftige-fahrzeuge/",
@@ -1193,8 +1210,7 @@
    "quelle": "AD HOC NEWS",
    "link": "https://www.ad-hoc-news.de/wirtschaft/produkte/irobot-roomba-j9-60-tage-weniger-staubbeutel-wechseln/70668573",
    "datum": "2026-12-12T13:29:00+00:00",
-   "thema": "Pflege und Alltag",
-   "text": "Der Roboterstaubsauger iRobot Roomba j9+ erstellt laut Hersteller Raumpläne siebenmal schneller als frühere Modelle. Kameragestützte Hinderniserkennung soll Schuhe, Kabel oder Futternäpfe umfahren. Die Clean Base soll Schmutz bis zu 60 Tage aufnehmen. Zwei Gummibürsten reinigen Hartboden und Teppich. Er saugt nur und wischt nicht. Der Hersteller nennt einen Preis von 999,00 Euro (Stand 12.12.2026)."
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Google-Rechenzentrum: Wallonien stoppt den Plan in Belgien",
