@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T11:20:30.325487+00:00",
+ "aktualisiert": "2026-12-19T11:28:00.013086+00:00",
  "meldungen": [
   {
    "titel": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
@@ -252,8 +252,7 @@
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
-   "thema": "Handel",
-   "text": "Im Skandal um den Schmuggel von KI-Chips des Konzerns Nvidia nach China gibt es Streit in der Regierung von Präsident Donald Trump. Handelsminister Howard Lutnick erwartet nach eigenen Worten bald eine Anklage gegen eine ehemalige Managerin von Megaspeed. Justizminister Todd Blanche widersprach. Die Nvidia-Aktie stieg um zwölf Prozent. Senatoren beider Parteien kritisierten Lutnick scharf. Die Demokraten planen Untersuchungsausschüsse."
+   "thema": "Handel"
   },
   {
    "titel": "Wirtschaftsminister Lutnick sieht sich 9 Vorwürfen im Zusammenhang mit Nvidia-Chips gegenüber.",
@@ -472,7 +471,8 @@
    "quelle": "derStandard.at",
    "link": "https://www.derstandard.at/story/3000000354707/falsche-jobs-echte-front-wie-russland-mit-ki-weltweit-soldaten-koedert",
    "datum": "2026-12-17T07:13:00+00:00",
-   "thema": "Roboter"
+   "thema": "Roboter",
+   "text": "Die Unternehmen Anthropic, OpenAI und Meta haben eine russische Rekrutierungskampagne offengelegt. Über Stellenanzeigen auf Facebook und Instagram wurden junge Männer angesprochen, die als Handwerker, Techniker oder Fahrer arbeiten sollten. Versprochen wurden Einschreibboni von 15.000 bis 18.000 Dollar, Monatslohn bis 3.000 Dollar und die russische Staatsbürgerschaft. Stattdessen kamen die Angeworbenen mit minimaler Ausbildung an die Front in der Ukraine."
   },
   {
    "titel": "Rechenzentren: Sind zwei Teelöffel Wasser je KI-Anfrage viel?",
@@ -519,7 +519,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Passanten mussten ausweichen. Ein Radfahrer stellte sich dem Wagen in den Weg, woraufhin dieser anhielt. Die Polizei warnte, es hätte tragisch enden können. Tesla äusserte sich nicht. Die Behörden fordern eine Sperrung der Promenade in den Karten."
+   "text": "Ein fahrerloses Robotaxi des Typs Cybercab von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fussgänger und Radfahrer gefahren. Ein Augenzeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin das Fahrzeug anhielt. Ein Polizeisprecher sagte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Die Polizei forderte die Promenade in den Karten zu sperren."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -644,7 +644,8 @@
    "quelle": "Teslamag.de",
    "link": "https://teslamag.de/category/news",
    "datum": "2026-12-16T16:00:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "Tesla meldet Fortschritte bei seinem Robotaxi-Dienst, darunter mehr Autos, mehr Städte und das Cybercab in der Flotte. Eine Mehrheit der EU-Mitgliedsländer hat für die Zulassung von Tesla Assisted Driving gestimmt, wie Tesla mitteilte und das Verkehrsministerium bestätigte. In Bolivien entkam ein Geschäftsmann in der Nacht auf Dienstag einem Beschuss aus zwei Waffen."
   },
   {
    "titel": "Autoindustrie: Physical AI könnte Chinas Vorsprung vergrößern",
