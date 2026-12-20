@@ -1,6 +1,20 @@
 {
- "aktualisiert": "2026-12-20T09:08:30.619175+00:00",
+ "aktualisiert": "2026-12-20T10:58:04.087168+00:00",
  "meldungen": [
+  {
+   "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
+   "quelle": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IUU5lQk9jR1J6akF2bzhoR1RkWGJnSnloZjFoT1ZJVmhUMWhKeWlPeFhmWnZlUkNyaF9vT2VtdjRTSFh1MEpBNVFCbExCWktJdzd2UU8yRU5FYTlQYWUzSw?oc=5",
+   "datum": "2026-12-20T09:45:17+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Die USA verschärfen die Überprüfung von KI-Chips mit Verbindungen nach China.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFJhcVNhai1BLUFab0U4Z3FQTEN3cE9BTDRTNm1GZ21uQkRFZnZKeXBJdnUyampsalJsdEh3SUZ2N21ib2J4MmFVTUE4RVVsSzRNdGMyT1Vrb2dzV28xVld6a0ZrZWFEaUpPS1ZKZGdTcldMdnZLd3BNWW1JTkotLWNrUUpNMzhWT2c?oc=5",
+   "datum": "2026-12-20T09:32:57+00:00",
+   "thema": "Handel"
+  },
   {
    "titel": "China entwickelt 100 Standards für humanoide Roboter.",
    "quelle": "Vietnam.vn",
@@ -16,6 +30,29 @@
    "thema": "Roboter"
   },
   {
+   "titel": "EngineAI zeigt T800 mit stehendem Dreifach-Salto in beide Richtungen",
+   "quelle": "weltstimme",
+   "link": "https://weltstimme.com/technologie/engineai-zeigt-t800-mit-stehendem-dreifach-salto-in-beide-richtungen/",
+   "datum": "2026-12-20T02:39:00+00:00",
+   "thema": "Österreich",
+   "text": "Der chinesische Hersteller EngineAI aus Shenzhen veröffentlichte am 18. Dezember 2026 ein 23 Sekunden langes Video auf X. Darin zeigt sein humanoider Roboter T800 stehende Dreifach-Salti nach hinten und vorne, ohne Anlauf und Sicherungsseil. Laut Unternehmen ist es der weltweit erste seriengefertigte ausgewachsene Humanoid, der dies schafft. Eine unabhängige Prüfung liegt nicht vor. Trainingsmethoden und Erfolgsquote blieben unveröffentlicht."
+  },
+  {
+   "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
+   "quelle": "Forschung und Wissen",
+   "link": "https://www.forschung-und-wissen.de/nachrichten/technik/chinas-roboter-t800-landet-weltweit-ersten-dreifach-salto-aus-dem-stand-133717735",
+   "datum": "2026-12-20T02:14:00+00:00",
+   "thema": "Roboter",
+   "text": "Der Serienroboter T800 des chinesischen Herstellers EngineAI aus Shenzhen zeigt im Video dreifache Salti rückwärts und vorwärts, ohne Anlauf. Das 23 Sekunden lange Video erschien am 18. Dezember 2026 auf X und ging rasch viral. Laut EngineAI ist der T800 der erste ausgewachsene Serienhumanoid mit diesem Sprung. Eine unabhängige Prüfung fehlt. Die Bewegungsmethode bleibt unklar."
+  },
+  {
+   "titel": "Die nächste KI-Revolution: 6 ETFs für den 5-Billionen-Dollar-Robotikboom!",
+   "quelle": "FinanzNachrichten.de",
+   "link": "https://www.finanznachrichten.de/nachrichten-2026-12/70432439-die-naechste-ki-revolution-6-etfs-fuer-den-5-billionen-dollar-robotikboom-268.htm",
+   "datum": "2026-12-20T02:00:00+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Ein chinesischer humanoider Roboter verblüfft mit einem dreifachen Salto ohne Anlauf.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzM4dXZqbmhKc2duOWlacFc3Zm5hTUNHQVZXUWt6c1hsaWw3Ti1CSV9zS3NsUUFDZzFRVThmRFBHSXNMVmdQV3dRR1MyME1pMVEtZzVTUTVER0x6YkdMME1LV2pxbElpNS1sMVh3ZExScTJHaXNxcjd4Y1NjcE8zd0FOTTZacGpMdzIzaktwWnlqaVUxRUFBWXFTRW0yNVViQ202MmFn?oc=5",
@@ -23,25 +60,10 @@
    "thema": "Roboter"
   },
   {
-   "titel": "Teslawerk in Grünheide: Produktion von Robotaxis erfordert Tausende Mitarbeiter",
-   "quelle": "DER SPIEGEL",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/teslawerk-in-gruenheide-produktion-von-robotaxis-erfordert-tausende-mitarbeiter-a-e887a470-62ff-4880-ad3e-79f070559ad6",
-   "datum": "2026-12-20T00:31:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Tesla plant in Grünheide bei Berlin eine neue Produktionshalle, in der langfristig bis zu einer Million Robotaxis vom Band laufen sollen. Werksleiter André Thierig geht davon aus, dass eine vierstellige Zahl neuer Beschäftigter hinzukommt; derzeit arbeiten dort rund 13.000 Menschen. Tesla will dafür rund drei Milliarden Euro investieren. Thierig nennt 2029 als Ziel für den Produktionsstart."
-  },
-  {
-   "titel": "Ukrainische Bodenroboter bestehen Härtetraining in Finnland – Finnland schweigen vorerst",
-   "quelle": "FOCUS Online via MSN",
-   "link": "https://www.msn.com/de-de/nachrichten/other/ukrainische-bodenroboter-bestehen-h%C3%A4rtetraining-in-finnland-finnland-schweigen-vorerst/ar-AA2jM1re",
-   "datum": "2026-12-20T00:25:00+00:00",
-   "thema": "Österreich"
-  },
-  {
    "titel": "Eine Million Robotaxis aus Brandenburg: Was über die Milliarden-Pläne von Tesla bisher bekannt ist",
-   "quelle": "Berliner Kurier via MSN",
-   "link": "https://www.msn.com/de-de/nachrichten/other/eine-million-robotaxis-aus-brandenburg-was-%C3%BCber-die-milliarden-pl%C3%A4ne-von-tesla-bisher-bekannt-ist/ar-AA2jXVlO",
-   "datum": "2026-12-20T00:12:14+00:00",
+   "quelle": "Berliner Kurier",
+   "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
+   "datum": "2026-12-20T01:12:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -52,11 +74,11 @@
    "thema": "Roboter"
   },
   {
-   "titel": "USA-News | Vance bei Turning Point USA-Treffen ausgebuht",
-   "quelle": "t-online.de",
-   "link": "https://www.t-online.de/nachrichten/ausland/usa/id_101582004/usa-news-vance-bei-turning-point-usa-treffen-ausgebuht.html",
-   "datum": "2026-12-19T18:53:00+00:00",
-   "thema": "Handel"
+   "titel": "Pflegeroboter (Staffel 1, Folge 17) - Maloney",
+   "quelle": "SRF",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3RCSm91NG9kVmpvcVJwMFgtSHNoREEtVkZlLVFSNk1OY1lCT0hiNHRtbnJtR3hNRWtYTUx3cjROVWx5Nk9FNEVGYzhZMVpuWDNJbjRUVkp2ZEd5elN2bG5pS2MzeGNGeFFGdjdXWWlFLTF6dEFOT1prTjRJODRXMEQwRG5qQ084NnhtcFRZYXFjX2xhOFp0UDQxR2RHcGt3VFRMelYwLXNTaHpRTkE?oc=5",
+   "datum": "2026-12-19T19:06:18+00:00",
+   "thema": "Pflege und Alltag"
   },
   {
    "titel": "Lebende Neuronen steuern einen Roboterhund: Biocomputing",
@@ -72,6 +94,13 @@
    "datum": "2026-12-19T16:00:00+00:00",
    "thema": "Roboter",
    "text": "Der Roboterhund Spot von Boston Dynamics läuft auf vier Beinen und steigt Treppen. Laut Hersteller trägt er gut 20 Kilogramm Ausrüstung und weicht Hindernissen aus. Unternehmen nutzen ihn für Inspektionen in Fabriken, etwa die Brauerei AB Inbev und der Reifenhersteller Michelin. Der Chiphersteller Globalfoundries kündigte an, ihn in Dresden einzusetzen. Feuerwehren und Polizei nutzen ihn, wo es für Menschen gefährlich ist."
+  },
+  {
+   "titel": "China: Experten befürchten US-Führung bei der Produktion integrierter humanoider Roboter",
+   "quelle": "Agenzia Nova",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVVp2Q3VGamRjdk51V3JIVmRpSTVDNWpGMkJuVzBZODRPSWkxb1B3RWdZN0pVbXp1RERvWVAtU09WMm1hMEhHUThsQlhOLUpHQW93RV85XzE2YUJjSGdFN3U1cGE3WHVzMGF6TWZqZEp4WEtzRG5hYk1rZHVlaFhNdDdWMzZBVEMzcmtMOTJra1ZRX1ZfUWtuUlhOQkRnM1pnZXdCaEdNUVNzaFl1SDZpSHdXTjJzbDBpWXR5N1k2aWZLQlBKa2trOTBWWVZqcDE1WnVWVDgzYTA?oc=5",
+   "datum": "2026-12-19T13:27:35+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Die USA setzen nach dem Skandal um den Schmuggel von Nvidia-Chips nach China Unternehmen auf die schwarze Liste",
@@ -95,13 +124,6 @@
    "thema": "Pflege und Alltag"
   },
   {
-   "titel": "Ecovacs-Angebote: Die besten Deals für Deebot, Winbot und GOAT im Überblick",
-   "quelle": "Netzwelt",
-   "link": "https://www.netzwelt.de/schnaeppchen/248791-ecovacs-angebote.html",
-   "datum": "2026-12-19T09:22:00+00:00",
-   "thema": "Pflege und Alltag"
-  },
-  {
    "titel": "Exportbeschränkungen nach China: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
    "quelle": "n-tv.de",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZV84TG1OR2FPYkN6X0dYc1FQcnhSckJ0cTVGOVA2YmNEZ0xLRlpHMmYyZy1VN1ZndUNwY05pVjhxUEF1cU5LbTIybjR2b0VhZ0RRNTdsbmlBVTY3UEJ3djB3b3FHOTR3RW9vVHZYMDRvM3JSTk9UcEFVa2NDZUQybkMzOWN2X05WM0tGN1gwUEtmMnVBb1FEQ3ExYUE2VWxMTUF0Y3ZMVXkxX0xK?oc=5",
@@ -121,6 +143,13 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ2djNm1Cc0xsd19MZTlvVmJoc2dON2lZa2ZWUHAzSXdqLTdRVHZpZDQ2eXBQcmhKSHRrZnBwaHJhU0dUQ3FPd1IzMmFvQ09Vc0N3RGdfbzdmbUYyS09ka0NOUXB1WW5fXzMtTGd1Q3lVU3FlY0xyLTlYWUhqTFpiZWtEMTlaOGpUM3pNVGdaYXc4YmJnUzBn?oc=5",
    "datum": "2026-12-19T08:05:20+00:00",
    "thema": "Österreich"
+  },
+  {
+   "titel": "Key facts: NVIDIA revenue rose 103%; some China chips halted; Trump says dispute resolved",
+   "quelle": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRTFwNElkVGVSc1NXU2gwQW1ndUM4aUV3ZjJPWWNoanNnQ2d3dm5TSlFkSUkta1U1NzZ1a28yWDdkanpYZloySGp2WlZGVG9hM3RpSk9rRDM1eFBmZ19BRXlDa1VsaEJfRG5lT0xWWkVHTEFGemRpckUySzBtQmdaRlRqWjNQVFJ2bWpWUTJFd0dBS3J2REI4LUk4ZF9hSlBjMzNETDZyNkJRY0xjYUZBMHlDSmo1czRQZ2pTTzlfZUtfRnoydUVTeWllUk9fV21DemlvcnlYV2pTUElhUzFR?oc=5",
+   "datum": "2026-12-19T08:00:00+00:00",
+   "thema": "Handel"
   },
   {
    "titel": "Nvidia-Skandal: Die erfolgreichste Industriespionageoperation der Geschichte",
@@ -272,6 +301,13 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Autonomes Fahren in Hamburg: Hochbahn gibt Start für erste Testfahrgäste frei",
+   "quelle": "szene hamburg",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jLXBJXzB0cXFSVk1ad19tZWw2VDI0RTNKbjNxWXpHeGt4OGR1bk1KbHQ4MFNXOFVpemJDeWMyaG9RVzZtZTRib0tQUEdTaW5sZzFNeG8yUERyMXZZcnZGYW0zQ2lZUQ?oc=5",
+   "datum": "2026-12-18T08:05:13+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Mercedes vor Tesla: Jetzt beginnt die nächste Revolution auf Deutschlands Straßen",
    "quelle": "WELT",
    "link": "https://www.welt.de/wirtschaft/plus6b212931f68742fe093f029e/mercedes-vor-tesla-jetzt-beginnt-die-naechste-revolution-auf-deutschlands-strassen.html",
@@ -340,7 +376,7 @@
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
    "thema": "Handel",
-   "text": "Im Skandal um geschmuggelte KI-Chips des Konzerns Nvidia nach China gibt es Streit in der Regierung von Präsident Donald Trump. Handelsminister Howard Lutnick erwartet laut eigener Aussage sehr bald eine Anklage gegen die frühere Megaspeed-Managerin Alice Huang. Justizminister Todd Blanche widersprach dem umgehend. US-Behörden werfen ihr Verbindungen zum chinesischen Geheimdienst vor. Die Nvidia-Aktie stieg daraufhin um zwölf Prozent."
+   "text": "Beim Schmuggel von KI-Chips des Konzerns Nvidia nach China gibt es Streit in der US-Regierung. Handelsminister Howard Lutnick sagte, er erwarte sehr bald eine Anklage gegen eine ehemalige Managerin von Megaspeed. Justizminister Todd Blanche widersprach und sagte, Lutnick habe dies nicht autorisiert. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Nvidia-Aktie stieg um zwölf Prozent. Senatoren beider Parteien kritisierten Lutnick."
   },
   {
    "titel": "KI-Roboter-Boom 2027: Neue antizyklische Chancen",
@@ -397,13 +433,6 @@
    "quelle": "Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
    "datum": "2026-12-17T20:29:04+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Lutnick schlägt Regelung vor, um nach China geschmuggelte KI-Chips zu deaktivieren",
-   "quelle": "Unite.AI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDUwSkRFbjFzZjZiM1dOeEl0ZDhKYzkwZmU3M0RGbXZ2X2xyd0duOC1yQnM0X2dVcWNIMjFFc3EwNzJDSHp3cjhyY0FlM0FXNmZiWksta1JfQnh6MFpEUWswSHJ6X0x3STJfZXQ2ZmhacHdiTHJkUGNaWWJNX2c4U29QSG5pRUY5TnRkWUxMcw?oc=5",
-   "datum": "2026-12-17T20:17:09+00:00",
    "thema": "Handel"
   },
   {
@@ -561,6 +590,13 @@
    "text": "Der US-Handelsminister Howard Lutnick hat angekündigt, dass eine ehemalige Managerin des in Singapur ansässigen Nvidia-Kunden Megaspeed sehr bald wegen Schmuggels angeklagt werde. Auch ihr Geschäftspartner und nach eigenen Angaben Ehemann stehe im Visier der Justiz. Es geht um Nvidia-Chips, die nach China geschmuggelt worden sein sollen. Megaspeed wird von US-Behörden verdächtigt, Technik nach China umgeleitet zu haben."
   },
   {
+   "titel": "17. Dezember 2026: Das Wichtigste des Tages",
+   "quelle": "Tages-Anzeiger",
+   "link": "https://www.tagesanzeiger.ch/17-dezember-2026-das-wichtigste-des-tages-623118978764",
+   "datum": "2026-12-17T09:02:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Anhörung im US-Senat - Handelsminister: Anklage gegen Geliebte von Nvidia-Chef geplant",
    "quelle": "Schweizer Radio und Fernsehen (SRF)",
    "link": "https://www.srf.ch/news/international/anhoerung-im-us-senat-handelsminister-anklage-gegen-geliebte-von-nvidia-chef-geplant",
@@ -590,6 +626,13 @@
    "datum": "2026-12-17T04:29:00+00:00",
    "thema": "Rechenzentren",
    "text": "Ein Branchenbericht des Energieinfrastrukturunternehmens AVK zeigt, dass Entwickler von Rechenzentren in Europa auf Stromanschlüsse warten müssen. Die Befragten nannten für einen Anschluss mit mindestens 100 Megawatt durchschnittlich 6,1 Jahre. Rund vier von zehn Projekten wurden laut Untersuchung verzögert, verkleinert, verlagert oder gestrichen. 87 Prozent der Entwickler vertrauen nicht darauf, dass Versorgungsunternehmen termingerecht liefern. Fachleute warnen vor einem Rückstand."
+  },
+  {
+   "titel": "Samsung investiert 14,5 Milliarden in Kühlung von KI-Rechenzentren",
+   "quelle": "invidis",
+   "link": "https://invidis.de/2026/12/ma-samsung-investiert-145-milliarden-in-kuehlung-von-ki-rechenzentren/",
+   "datum": "2026-12-17T03:50:00+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "TeraWulfs teure AI-Wette belastet Anthropic und Google",
@@ -627,7 +670,8 @@
    "quelle": "watson",
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "In Miami Beach ist ein fahrerloses Cybercab-Robotaxi von Tesla auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen. Ein Zeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin der Wagen anhielt. Die Polizei sagte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Der Dienst war in Miami erst wenige Tage zuvor gestartet."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -661,17 +705,18 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fussgänger-Promenade",
+   "quelle": "SWI swissinfo.ch",
+   "link": "https://www.swissinfo.ch/ger/teslas-cybercab-robotaxi-verirrt-sich-in-fussg%c3%a4nger-promenade/92556925",
+   "datum": "2026-12-16T23:09:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Robotaxi vom Typ Cybercab des Herstellers Tesla ist in Miami Beach auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
+  },
+  {
    "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
    "quelle": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHJqTkNGdmNjSDFTTDh2U1R6NzBWQURKT2R2UWJvSkwyVHhmd1d3OGxkRVNuWGJEQTl6SmdfWjh0TExrbklRbFZhT1pISnMwX3ZnbEQwSkh6V1U0Zld6dGZmVDFGTFdPMy0tTHdJZnl3X2lGVTlzUFZjUmNhSHlqeDZWLWVpTUFKOUk5dkNvTERWVE1ORUhQeWEzcW9jZVQyREE?oc=5",
    "datum": "2026-12-16T22:52:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Tesla-Robotaxi fährt in Miami auf Fußgängerpromenade",
-   "quelle": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGZBcUthaUpSSHI0T2VBMERSc0pDR2ZDY0pPRmlIUnNwak1VbnFPYWVmS1c5TkE5dGVfWkRRU01yallCS3lNWjBJaXRTQUc2SFBaSUNxNHpTUVRzSFFoOER3QzdaaktKalViLXVmLXZPSFlEajJUSm5aSVZiYk82OFhwYVNpbld4bENtdXBnaVVQOWt5R2J6NE5kYW93Y3M?oc=5",
-   "datum": "2026-12-16T21:48:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -719,13 +764,6 @@
    "thema": "Österreich"
   },
   {
-   "titel": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
-   "quelle": "ZEIT ONLINE",
-   "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-xi-jinping-china-ki-leitplanken-g20",
-   "datum": "2026-12-16T17:37:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg",
    "quelle": "Hardwareluxx",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFV0TXRoSElSYlViWGI5Rzl6WDdzWTdSaTlNVERnQlJiV0hfc3BjOEl4bkFON3REN1pnSERnbGpXakYwNXNlLWlCOVN4QnpacnktRlg4ODRSOGpaMXNFNkRHYTdlREFhV0g3ZTJyNmtGc296QmIxUTJsZGZtZDJ3c0ZUQTlyU0xVRzgzLWxzelJuVTBwcks4OG9DWHktdERxZ29jY2VCUzVlb05jYk1GbU94SnBNeXYwRTd0T3lxT19iTUZrbE4yWWN3bWdwVTFtTm5RQmJxMzBwcVhHQmRsU3JRTnVkRWVpenpTTi1yWQ?oc=5",
@@ -751,6 +789,13 @@
    "titel": "Nvidia: Wie viel Wachstum ist ohne China überhaupt möglich?",
    "quelle": "wallstreetONLINE",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUhXTGhCcEgxZi1RR2dtU3VTaUIwem9wOGpQbUlRQkZNTWVYUENzc3ZhQzk5Y0hTa3laTG51a2FxSlppMWtteExoR0cta19rWlFEcVQyc3NEUjZLaVdnUzQ0cWgyTDY4YmEyNFJZN1BNV1RTTW8wX0NDcktQUElmZXMwVVFEd0FveHJ3dUdiUzVuZkdVUWxibjRTVTlFVEtSTVhtelBxQUZRT1BvVUdMc2Z1MFlqa2NiQ1E?oc=5",
+   "datum": "2026-12-16T16:59:00+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Das Drama um Nvidia nimmt kein Ende",
+   "quelle": "wallstreetONLINE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zX3lvQTNNSDFRY1p2a0VMTTVyYXpqakJ3bG9qOXdVWGU5VWRRUTVDM3dvZVJrWmNPRzVJYi1tNklsWHNWQ3VEOG9ucW12ZXd5M0VjcWlGSUkyck9vS2t5elJWM0VuREh0S1piTTZESkl4ZU5uejBwT2FsV245SkE?oc=5",
    "datum": "2026-12-16T16:59:00+00:00",
    "thema": "Handel"
   },
@@ -971,6 +1016,13 @@
    "text": "Nvidia hat chinesische Kunden informiert, dass die Lieferung mehrerer KI-Chips ausgesetzt wird, obwohl diese den US-Exportkontrollen entsprechen. Damit weicht der Chiphersteller von seiner langjährigen Strategie ab, den Absatz in China weiter auszubauen. Betroffen sind vier Produkte, darunter der L20, der RTX Pro 5000 und der RTX Pro 6000D. Die Gründe und die Dauer des Stopps sind bislang unklar."
   },
   {
+   "titel": "EU genehmigt Teslas Fahrassistenzsystem",
+   "quelle": "trend.at",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTkpTdjZ1NlVTNWVGOE40LTdvc1VNNXhiY0RhN3ljQXFNaHhtUFhaWlpiaFkzdzh6Q0JqZjBQbVZKMzNtUFhmZHJySWxtSnJ2Vnd5dkxPMHB3Ql8zekhvQkVMWTI4RXhXUXh6Q1JzcXFmRGdFZGFSZTBOTk9mQXNuWWt2SQ?oc=5",
+   "datum": "2026-12-15T17:12:00+00:00",
+   "thema": "Österreich"
+  },
+  {
    "titel": "Das von VC für Hype-Zwecke hochgespielte „kleine Wunderkind der Physical AI“ macht kaum nennenswerte Fortschritte – Aktuelle Analyse",
    "quelle": "eu.36kr.com",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nYVM3U2Z4ZHhicVZqV1RTZXRFNGQzRkZwZmczV3QyZllMTnJDa3FFVDVEWWdkRUZMQWRKako0c3lkdlE2cEVkN2xsSkU1OWxaWGlz?oc=5",
@@ -1019,6 +1071,13 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnE4OGhmd2x3ZkhXWXF0ZGF3QVVzbFdGdl9rTGFvY1ZjREhkVmJnRVlDQ2k4QnJPeVJRTElmY1Bmdm5fb2ZUcWdZZXdKZjFUNXNDS0p0TXJKemJ1X0pnZ3dPbURDd1M5SFB0Ry1PRjB2Sm8zY2FGTkRsZndGUXNfMDBQb2pyck5lUG1Kd1FEMnBIdXVSazR5V05raWl0d9IBnAFBVV95cUxNVDJYTVRseVc4QUxlaGo0Qll2T1JlSVh3eWd5cDhuZEVTY2E4WlM1eG1va1RVMTktd0dETHFXSFdQT3hjM3BnbEdlWGd6Ni1qc1NxZzVpZjNhbVFaazFDZWo3REFhWDVnQ0NibncyZTBwaHRlVE5YT2tkczhSNTRXa3BjN09LSE1Tb3lHd3JtMFFFYU42VklhUDVKTnA?oc=5",
    "datum": "2026-12-15T15:14:26+00:00",
    "thema": "Roboter"
+  },
+  {
+   "titel": "Die EU gibt grünes Licht für Teslas assistiertes Fahren",
+   "quelle": "Autobild.de",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTJSWlBIVkRqOXVUa3l5MnE5RWRxd0tESEdOVmtEaW96WUR4VnBHbnBxV2lRdTR2bEhGSV9WV291SUlMSmJkZmpDa19ZUVRHMExKcWFUZUJ3MmdkNmxMS2dfbFJ0OWh5elhwYlJESnB6Vjh3YkNFRG85VlBEblFOVVFXTVdOeXBVdzhnVmE5VHZkM0Qtc0RUVnJsVVA0Z3M?oc=5",
+   "datum": "2026-12-15T14:34:00+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Ein Rechenzentrum wie ein „Palast“? Forchheim diskutiert über ungewöhnliche Pläne",
@@ -1117,20 +1176,6 @@
    "text": "Estun Automation und die Hong Kong University of Science and Technology wollen den Angaben zufolge ein gemeinsames Labor für industrielle physische KI einrichten. Die Vereinbarung wurde am 15. Dezember 2026 unterzeichnet. Das Labor soll Robotik und verkörperte Intelligenz erforschen und Ergebnisse an realen Produktionslinien prüfen. Guo Song, Chair-Professor an der HKUST, wird es leiten. Die Partner planen außerdem gemeinsame Graduiertenprogramme."
   },
   {
-   "titel": "Die EU gibt grünes Licht für Teslas assistiertes Fahren",
-   "quelle": "Auto Bild",
-   "link": "https://www.autobild.de/artikel/eu-entscheid-freigabe-fuer-den-tesla-fahrassistenten-28686103.html",
-   "datum": "2026-12-15T07:35:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Infineon will Milliarden mit KI verdienen",
-   "quelle": "Die Presse",
-   "link": "https://www.diepresse.com/41551191/infineon-oesterreich-will-milliarden-mit-ki-rechenzentren-verdienen",
-   "datum": "2026-12-15T06:59:00+00:00",
-   "thema": "Österreich"
-  },
-  {
    "titel": "Autonomes Fahren: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
    "quelle": "WirtschaftsWoche",
    "link": "https://www.wiwo.de/unternehmen/auto/assistiertes-fahren-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277946.html",
@@ -1154,13 +1199,6 @@
    "thema": "Österreich"
   },
   {
-   "titel": "Autonomes Fahren: Europäer gespalten gegenüber Tesla-Software",
-   "quelle": "Elektroauto-News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFRTMUNMX0NYUTE2N2I0aDlRY0FxN1NlMFZoeXB1cFdWOG80M2J2TC1ROVE3Mk5aVjNmclNHRTE4Z1FiellxNHBTRU81UVFTTW03ajV0a0MyMnBxZkd2S3dBcUNSOW9sVnZRU2R4eHZNUVlINk5fdVZuMkpEME1SR0xYckhqNmppSFhobm1tSUZZYlZMb3RmZ0RLZmFXVk4yWmc?oc=5",
-   "datum": "2026-12-15T04:22:35+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
    "titel": "Nvidia setzt Lieferung von KI-Chips nach China aus",
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4414788",
@@ -1175,6 +1213,13 @@
    "datum": "2026-12-15T02:11:00+00:00",
    "thema": "Handel",
    "text": "Nvidia setzt nach Angaben von Insidern die Lieferung mehrerer KI-Chips nach China aus. Betroffen seien Produkte, die nicht unter die US-Exportkontrollen fallen. ByteDance, Alibaba und Tencent hatten laut Reuters im Oktober mehr als drei Millionen RTX-Pro-5500-Einheiten im Gesamtlistenpreis von über 35 Milliarden Dollar bestellt. Gründe und Dauer der Aussetzung wurden nicht genannt. Nvidia war zunächst nicht erreichbar."
+  },
+  {
+   "titel": "Tesla Cybercab: Elektroautobauer will autonomes Fahren stärken",
+   "quelle": "watson",
+   "link": "https://www.watson.ch/international/auto/803270079-tesla-cybercab-elektroautobauer-will-autonomes-fahren-staerken",
+   "datum": "2026-12-15T00:10:00+00:00",
+   "thema": "Selbstfahrend"
   },
   {
    "titel": "Tesla Charging kündigt zwei private Supercharger für Robotaxis in Austin an",
@@ -1218,13 +1263,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaEJQa2dYZlZ2dGd2V2RVdFl1U2FlUURZVEZIV25sTTdFMWRPR1BCazI4WHQ0ckVEem1CS0haZG5tRVJrUHh2QUpOZWxGM29fWmFIdllkZmdpTTlDdHZ5UEZqb3RFdVBQemdlUHJqUkNEUERKTFQwRnZ3VzhQZFhYVXZpLVJYLVJ5SVBiMmI5UFJJcEhnVGFQRFB1ZVJCb2lMbmx3cQ?oc=5",
    "datum": "2026-12-14T19:00:00+00:00",
    "thema": "Österreich"
-  },
-  {
-   "titel": "Chinesische Robotikunternehmen präsentieren auf der CES 2027 eine Reihe neuer Technologien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazhFU0YxUGM1ZGRVeEJEcXFoTXU4MFJxQ0FQem0zcUdXYzNwNGlfWHdyUjFYbmF0NzZ0NTVnb1dmVDRmOE9xUXFSWUdsQnJRUThVMnpwY3hwcXdHNWFEU21UTmRjbHhLSWxCR0txZGRSSTNELWNQQU1LLUo4d3dXYjFVUDR5MF9jMDRIRFZxN0VoWVRBRDl4amZn?oc=5",
-   "datum": "2026-12-14T17:19:00+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
@@ -1275,6 +1313,13 @@
    "datum": "2026-12-14T10:09:00+00:00",
    "thema": "Pflege und Alltag",
    "text": "Vernetztes Spielzeug kann Mikrofon, Kamera und Internetverbindung nutzen und dabei persönliche Daten erfassen. Die Verbraucherzentrale Sachsen warnt vor Antworten, die für Kinder ungeeignet sein können. In einem Test von US-Verbraucherschützern gab ein KI-Teddy Auskunft über Messer und Streichhölzer. Vor dem Kauf hilft ein Blick auf Datenschutzhinweise und Herstellerangaben. Es sollte gemeinsam mit dem Kind eingerichtet werden."
+  },
+  {
+   "titel": "Physical AI und Robotik: Vom Konzept zur erfolgreichen Skalierung",
+   "quelle": "Bitkom e. V.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkc3YnBLUWRDY21RN000SW9YaDlENmVxRXJzWnFCV3pHLTJ1Y3otQm9naFFSZmNGdDFYVW5yRFcyeGdtVlFPdnp4dm0tN2RlMVJTRDIzeExFS1ExOHVTMG40V25pN3pPbUZ2Rm5kd3JhT25QWHA4cXpfNl9RaFVSZnp0dVJrTHlHS0JaTnE0MWpIYllzM05WbjNkWUJCYmg3UHY3YUdMZmxVc2lW?oc=5",
+   "datum": "2026-12-14T10:07:46+00:00",
+   "thema": "Roboter"
   },
   {
    "titel": "Nvidia-China-Chips: Was US-Senatoren zu Huang sagen",
@@ -1411,13 +1456,6 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODlJWDlldTROYVhoWWdRLWdsSTBLbDdpd1NZdWhqNnlmUWxUXy1OOVFyQWZzUlVCUC1sUFd1SnZKbGU2bndxRW1NbWFBNHJGQmxqRUtGNEhPT2FsejFwTXBHUlZhNGtoc2d3UFByMnZqb0N5emJwUHlzTUFhMzJYOC1WRExNTXl6MldubEpfdHItVzVjejNnQUNhbVd0dTRoTmNORmh3cDdRVjFNS3pfdkhSMWd0dw?oc=5",
    "datum": "2026-12-13T11:47:01+00:00",
    "thema": "Handel"
-  },
-  {
-   "titel": "Roboter Arnie begrüßt die Gäste, sein Kollege zapft das Bier",
-   "quelle": "DiePresse.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXJRVHpHWFloZS1ha0R2TmtvVnpsMXhNRW5mN1cwbTZHc3dNbm0zNXhncFE3VmdqRXI0VnBzQjd5NHlmTEtJRzdzUGxldTdwYXIwcnpNQWFhY3hLTXBCaFh2THhlVzd2R25YMlpMZGszYnE4UWw1QjBweDloNmNIb1ZwMFg0eWRJNHIwcWl4MU5ILXVPdUVoMEx1aEw2QQ?oc=5",
-   "datum": "2026-12-13T10:03:53+00:00",
-   "thema": "Österreich"
   }
  ]
 }
