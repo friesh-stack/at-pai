@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:58:04.087168+00:00",
+ "aktualisiert": "2026-12-20T11:11:42.447316+00:00",
  "meldungen": [
   {
    "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
@@ -35,7 +35,7 @@
    "link": "https://weltstimme.com/technologie/engineai-zeigt-t800-mit-stehendem-dreifach-salto-in-beide-richtungen/",
    "datum": "2026-12-20T02:39:00+00:00",
    "thema": "Österreich",
-   "text": "Der chinesische Hersteller EngineAI aus Shenzhen veröffentlichte am 18. Dezember 2026 ein 23 Sekunden langes Video auf X. Darin zeigt sein humanoider Roboter T800 stehende Dreifach-Salti nach hinten und vorne, ohne Anlauf und Sicherungsseil. Laut Unternehmen ist es der weltweit erste seriengefertigte ausgewachsene Humanoid, der dies schafft. Eine unabhängige Prüfung liegt nicht vor. Trainingsmethoden und Erfolgsquote blieben unveröffentlicht."
+   "text": "EngineAI aus Shenzhen hat ein 23 Sekunden langes Video seines humanoiden Roboters T800 am 18. Dezember 2026 auf X veröffentlicht. Zu sehen sind stehende Dreifach-Salti nach hinten und vorne sowie eine 1.080-Grad-Drehung ohne Anlauf und Sicherungsseil. Das Unternehmen behauptet, der T800 sei der weltweit erste seriengefertigte, ausgewachsene humanoide Roboter mit diesem Sprung. Eine unabhängige Prüfung fehlt bislang."
   },
   {
    "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
@@ -60,11 +60,19 @@
    "thema": "Roboter"
   },
   {
+   "titel": "USA-News | Weißes Haus schickt Visa-Spezialeinheiten nach Europa",
+   "quelle": "t-online.de",
+   "link": "https://www.t-online.de/nachrichten/ausland/usa/id_101582004/usa-news-us-fluglotsen-sollen-offenbar-teils-durch-ki-ersetzt-werden.html",
+   "datum": "2026-12-20T01:38:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Eine Million Robotaxis aus Brandenburg: Was über die Milliarden-Pläne von Tesla bisher bekannt ist",
    "quelle": "Berliner Kurier",
    "link": "https://www.berliner-kurier.de/article/1-tesla-gruenheide-ausbau-robotaxis-millionen-jobs-10720285",
    "datum": "2026-12-20T01:12:00+00:00",
-   "thema": "Selbstfahrend"
+   "thema": "Selbstfahrend",
+   "text": "Tesla will in Grünheide bei Berlin eine neue Produktionshalle mit rund drei Milliarden Euro Investitionen errichten. Dort sollen perspektivisch bis zu eine Million Robotaxis entstehen. Werksleiter André Thierig erwartet zusätzlich eine substanzielle vierstellige Zahl an Mitarbeitenden. Die Produktion soll 2029 beginnen. Ein Teil des Geländes liegt im Wasserschutzgebiet, was eine Bürgerinitiative und die Grüne Liga befürchten."
   },
   {
    "titel": "EngineAI T800: Schafft dieser Roboter wirklich 3 Saltos aus dem Stand?",
@@ -96,11 +104,11 @@
    "text": "Der Roboterhund Spot von Boston Dynamics läuft auf vier Beinen und steigt Treppen. Laut Hersteller trägt er gut 20 Kilogramm Ausrüstung und weicht Hindernissen aus. Unternehmen nutzen ihn für Inspektionen in Fabriken, etwa die Brauerei AB Inbev und der Reifenhersteller Michelin. Der Chiphersteller Globalfoundries kündigte an, ihn in Dresden einzusetzen. Feuerwehren und Polizei nutzen ihn, wo es für Menschen gefährlich ist."
   },
   {
-   "titel": "China: Experten befürchten US-Führung bei der Produktion integrierter humanoider Roboter",
-   "quelle": "Agenzia Nova",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVVp2Q3VGamRjdk51V3JIVmRpSTVDNWpGMkJuVzBZODRPSWkxb1B3RWdZN0pVbXp1RERvWVAtU09WMm1hMEhHUThsQlhOLUpHQW93RV85XzE2YUJjSGdFN3U1cGE3WHVzMGF6TWZqZEp4WEtzRG5hYk1rZHVlaFhNdDdWMzZBVEMzcmtMOTJra1ZRX1ZfUWtuUlhOQkRnM1pnZXdCaEdNUVNzaFl1SDZpSHdXTjJzbDBpWXR5N1k2aWZLQlBKa2trOTBWWVZqcDE1WnVWVDgzYTA?oc=5",
-   "datum": "2026-12-19T13:27:35+00:00",
-   "thema": "Roboter"
+   "titel": "Die Regierung kündigt ein 200-Megawatt-Rechenzentrum an – wer wird investieren und woher soll der Strom kommen?",
+   "quelle": "Sloboden Pechat",
+   "link": "https://www.slobodenpecat.mk/de/levica-bara-ostavka-od-direktorkata-na-uchilishteto-vo-gjorche-petrov-inaku-kje-bara-nejzino-razreshuvanje/",
+   "datum": "2026-12-19T13:50:00+00:00",
+   "thema": "Rechenzentren"
   },
   {
    "titel": "Die USA setzen nach dem Skandal um den Schmuggel von Nvidia-Chips nach China Unternehmen auf die schwarze Liste",
@@ -170,6 +178,13 @@
    "quelle": "Deutsche Wirtschaftsnachrichten",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQVotM2s1aFRPN3lWM3ZRMUZmSWNKNDJqSnlUZFA2NmxnX2drQV9mczBENzE5dHByR3Buc2RjVXpfZnZvYVhsSDYxdHZ2VllDVWJRREV0cFhULW1TaXRVUXlJbDNMaFl0TGpmREI3N3FkeVczaDJsbVdKbmJaM25jaVhmMFdvRDlVVUdyUDVjXzZNdEl4a3RQOFlrNXZ4T2U4Rll1dTh2bGptSmlqR3ZrTWRDM2xYT2ROalhHS013?oc=5",
    "datum": "2026-12-19T05:03:00+00:00",
+   "thema": "Roboter"
+  },
+  {
+   "titel": "China treibt die Standardisierung in der humanoiden Roboterindustrie voran.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzAzOGJBay1JZVdmUXdTUjRQc3F3cWJ0azlJRTlGU0VLRHRHcm1VUkdmYmdqVEtNM0VuOW9fSUZvTk1TM0Z2a0FBRmoyM0dBNGJLNmtKc0s5dDczY1hYb09SQXRmMjMwN3hlb1dyZnNRWVBqVXNLQWVVSURxa3pySTAzQnp2YVZ4R3JwUjNaUTRRYXF6ekVnOVc5RQ?oc=5",
+   "datum": "2026-12-19T03:57:37+00:00",
    "thema": "Roboter"
   },
   {
@@ -376,7 +391,7 @@
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
    "thema": "Handel",
-   "text": "Beim Schmuggel von KI-Chips des Konzerns Nvidia nach China gibt es Streit in der US-Regierung. Handelsminister Howard Lutnick sagte, er erwarte sehr bald eine Anklage gegen eine ehemalige Managerin von Megaspeed. Justizminister Todd Blanche widersprach und sagte, Lutnick habe dies nicht autorisiert. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Nvidia-Aktie stieg um zwölf Prozent. Senatoren beider Parteien kritisierten Lutnick."
+   "text": "Im Skandal um geschmuggelte KI-Chips nach China streitet die US-Regierung. Handelsminister Howard Lutnick erwartet bald eine Anklage gegen die frühere Megaspeed-Managerin Alice Huang. Justizminister Todd Blanche widersprach ihm. Lutnick sagte, Nvidia-Chef Jensen Huang sei keine Gefahr für die nationale Sicherheit. Die Nvidia-Aktie stieg um zwölf Prozent. Sollten die Demokraten den Kongress übernehmen, wollen sie Untersuchungsausschüsse einsetzen."
   },
   {
    "titel": "KI-Roboter-Boom 2027: Neue antizyklische Chancen",
@@ -433,6 +448,13 @@
    "quelle": "Tagesspiegel",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZVJ3dDJDVmZDOEFtc3pTR2JCQnFVRUFBbHZONXlvYVN4TS0wenV4cUV3SFRWbE1wOF9haVlwbEtuSWZ2TENQU1h3MlpaWW9XYm1kRVVGd3VjeXJCX1FySXF6djl1NkN6ZDZsbUJ4cEVkZkxJTGR4OFdfTEwzRXZROTFpQWhQbDFJNk9XV25Ocmh3VVp2R0pKUzFqMjNPam4tTW1BTXBTRC1ROWpYZ05uZV9BY2VYYjc5RXd3NUdYVU0tdzJUTXdLaEpTeGFUR0Y2dmdtWHVBaGVpc2s?oc=5",
    "datum": "2026-12-17T20:29:04+00:00",
+   "thema": "Handel"
+  },
+  {
+   "titel": "Lutnick schlägt Regelung vor, um nach China geschmuggelte KI-Chips zu deaktivieren",
+   "quelle": "Unite.AI",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDUwSkRFbjFzZjZiM1dOeEl0ZDhKYzkwZmU3M0RGbXZ2X2xyd0duOC1yQnM0X2dVcWNIMjFFc3EwNzJDSHp3cjhyY0FlM0FXNmZiWksta1JfQnh6MFpEUWswSHJ6X0x3STJfZXQ2ZmhacHdiTHJkUGNaWWJNX2c4U29QSG5pRUY5TnRkWUxMcw?oc=5",
+   "datum": "2026-12-17T20:17:09+00:00",
    "thema": "Handel"
   },
   {
@@ -590,13 +612,6 @@
    "text": "Der US-Handelsminister Howard Lutnick hat angekündigt, dass eine ehemalige Managerin des in Singapur ansässigen Nvidia-Kunden Megaspeed sehr bald wegen Schmuggels angeklagt werde. Auch ihr Geschäftspartner und nach eigenen Angaben Ehemann stehe im Visier der Justiz. Es geht um Nvidia-Chips, die nach China geschmuggelt worden sein sollen. Megaspeed wird von US-Behörden verdächtigt, Technik nach China umgeleitet zu haben."
   },
   {
-   "titel": "17. Dezember 2026: Das Wichtigste des Tages",
-   "quelle": "Tages-Anzeiger",
-   "link": "https://www.tagesanzeiger.ch/17-dezember-2026-das-wichtigste-des-tages-623118978764",
-   "datum": "2026-12-17T09:02:00+00:00",
-   "thema": "Handel"
-  },
-  {
    "titel": "Anhörung im US-Senat - Handelsminister: Anklage gegen Geliebte von Nvidia-Chef geplant",
    "quelle": "Schweizer Radio und Fernsehen (SRF)",
    "link": "https://www.srf.ch/news/international/anhoerung-im-us-senat-handelsminister-anklage-gegen-geliebte-von-nvidia-chef-geplant",
@@ -626,13 +641,6 @@
    "datum": "2026-12-17T04:29:00+00:00",
    "thema": "Rechenzentren",
    "text": "Ein Branchenbericht des Energieinfrastrukturunternehmens AVK zeigt, dass Entwickler von Rechenzentren in Europa auf Stromanschlüsse warten müssen. Die Befragten nannten für einen Anschluss mit mindestens 100 Megawatt durchschnittlich 6,1 Jahre. Rund vier von zehn Projekten wurden laut Untersuchung verzögert, verkleinert, verlagert oder gestrichen. 87 Prozent der Entwickler vertrauen nicht darauf, dass Versorgungsunternehmen termingerecht liefern. Fachleute warnen vor einem Rückstand."
-  },
-  {
-   "titel": "Samsung investiert 14,5 Milliarden in Kühlung von KI-Rechenzentren",
-   "quelle": "invidis",
-   "link": "https://invidis.de/2026/12/ma-samsung-investiert-145-milliarden-in-kuehlung-von-ki-rechenzentren/",
-   "datum": "2026-12-17T03:50:00+00:00",
-   "thema": "Rechenzentren"
   },
   {
    "titel": "TeraWulfs teure AI-Wette belastet Anthropic und Google",
@@ -671,7 +679,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "In Miami Beach ist ein fahrerloses Cybercab-Robotaxi von Tesla auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Spaziergänger und Jogger mussten ausweichen. Ein Zeuge stellte sich mit seinem Fahrrad in den Weg, woraufhin der Wagen anhielt. Die Polizei sagte, jemand hätte erfasst werden können. Tesla äusserte sich zunächst nicht. Der Dienst war in Miami erst wenige Tage zuvor gestartet."
+   "text": "Ein fahrerloses Robotaxi des Herstellers Tesla ist in der Stadt Miami Beach im Bundesstaat Florida auf eine Strandpromenade für Fussgänger und Radfahrer gefahren. Nach Angaben eines Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -705,18 +713,17 @@
    "thema": "Selbstfahrend"
   },
   {
-   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fussgänger-Promenade",
-   "quelle": "SWI swissinfo.ch",
-   "link": "https://www.swissinfo.ch/ger/teslas-cybercab-robotaxi-verirrt-sich-in-fussg%c3%a4nger-promenade/92556925",
-   "datum": "2026-12-16T23:09:00+00:00",
-   "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Robotaxi vom Typ Cybercab des Herstellers Tesla ist in Miami Beach auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
-  },
-  {
    "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
    "quelle": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHJqTkNGdmNjSDFTTDh2U1R6NzBWQURKT2R2UWJvSkwyVHhmd1d3OGxkRVNuWGJEQTl6SmdfWjh0TExrbklRbFZhT1pISnMwX3ZnbEQwSkh6V1U0Zld6dGZmVDFGTFdPMy0tTHdJZnl3X2lGVTlzUFZjUmNhSHlqeDZWLWVpTUFKOUk5dkNvTERWVE1ORUhQeWEzcW9jZVQyREE?oc=5",
    "datum": "2026-12-16T22:52:00+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
+   "titel": "Tesla-Robotaxi fährt in Miami auf Fußgängerpromenade",
+   "quelle": "Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGZBcUthaUpSSHI0T2VBMERSc0pDR2ZDY0pPRmlIUnNwak1VbnFPYWVmS1c5TkE5dGVfWkRRU01yallCS3lNWjBJaXRTQUc2SFBaSUNxNHpTUVRzSFFoOER3QzdaaktKalViLXVmLXZPSFlEajJUSm5aSVZiYk82OFhwYVNpbld4bENtdXBnaVVQOWt5R2J6NE5kYW93Y3M?oc=5",
+   "datum": "2026-12-16T21:48:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -1265,6 +1272,13 @@
    "thema": "Österreich"
   },
   {
+   "titel": "Chinesische Robotikunternehmen präsentieren auf der CES 2027 eine Reihe neuer Technologien.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazhFU0YxUGM1ZGRVeEJEcXFoTXU4MFJxQ0FQem0zcUdXYzNwNGlfWHdyUjFYbmF0NzZ0NTVnb1dmVDRmOE9xUXFSWUdsQnJRUThVMnpwY3hwcXdHNWFEU21UTmRjbHhLSWxCR0txZGRSSTNELWNQQU1LLUo4d3dXYjFVUDR5MF9jMDRIRFZxN0VoWVRBRDl4amZn?oc=5",
+   "datum": "2026-12-14T17:19:00+00:00",
+   "thema": "Roboter"
+  },
+  {
    "titel": "Auto ohne Fahrer: Tesla sieht autonomes Fahren als Zukunft",
    "quelle": "onvista",
    "link": "https://www.onvista.de/news/2026/12-15-auto-ohne-fahrer-tesla-sieht-autonomes-fahren-als-zukunft-0-10-26592150",
@@ -1307,19 +1321,19 @@
    "thema": "Roboter"
   },
   {
+   "titel": "Anwalt Dimov: \"Nicht bekannt, wann Tesla den Fehler beheben wird\"",
+   "quelle": "ORF ON",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbFg2b050OVBCamx3YlFXZERoeTBDcklNQVYzYkRHMWQ2YS1kWk5BR3N0bmpuTkdQSDd4cTA5VVZ1UGJyeUNoUU9pVzBYMWktQS1LRzd6VUhTWkV1eTRWNU9TS1JNUVRfbXk5SFhjS2NETEh6cEZJSmUzamd5LXRDWWFkY1Q1MWx2Q1Eyd1VRSDhYNjJUM203MmtGVmctWEVBcXhVRUtPM01Ec055VXJQUnJTTktETEpnNVBPd0hqLTdHRUxGald1VlVQSjYwLWc?oc=5",
+   "datum": "2026-12-14T12:47:20+00:00",
+   "thema": "Österreich"
+  },
+  {
    "titel": "KI-Spielzeug schenken: Worauf Sie vor und nach dem Kauf achten sollten",
    "quelle": "ÖKO-TEST",
    "link": "https://www.oekotest.de/freizeit-technik/ki-spielzeug-schenken-worauf-sie-vor-und-nach-dem-kauf-achten-sollten_602543_1.html",
    "datum": "2026-12-14T10:09:00+00:00",
    "thema": "Pflege und Alltag",
    "text": "Vernetztes Spielzeug kann Mikrofon, Kamera und Internetverbindung nutzen und dabei persönliche Daten erfassen. Die Verbraucherzentrale Sachsen warnt vor Antworten, die für Kinder ungeeignet sein können. In einem Test von US-Verbraucherschützern gab ein KI-Teddy Auskunft über Messer und Streichhölzer. Vor dem Kauf hilft ein Blick auf Datenschutzhinweise und Herstellerangaben. Es sollte gemeinsam mit dem Kind eingerichtet werden."
-  },
-  {
-   "titel": "Physical AI und Robotik: Vom Konzept zur erfolgreichen Skalierung",
-   "quelle": "Bitkom e. V.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkc3YnBLUWRDY21RN000SW9YaDlENmVxRXJzWnFCV3pHLTJ1Y3otQm9naFFSZmNGdDFYVW5yRFcyeGdtVlFPdnp4dm0tN2RlMVJTRDIzeExFS1ExOHVTMG40V25pN3pPbUZ2Rm5kd3JhT25QWHA4cXpfNl9RaFVSZnp0dVJrTHlHS0JaTnE0MWpIYllzM05WbjNkWUJCYmg3UHY3YUdMZmxVc2lW?oc=5",
-   "datum": "2026-12-14T10:07:46+00:00",
-   "thema": "Roboter"
   },
   {
    "titel": "Nvidia-China-Chips: Was US-Senatoren zu Huang sagen",
