@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-20T11:11:42.447316+00:00",
+ "aktualisiert": "2026-12-20T11:27:12.191099+00:00",
  "meldungen": [
+  {
+   "titel": "Siemens Amberg testet humanoide Roboter in der Produktion",
+   "quelle": "Idowa.de",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhBVGR4cEk4bHBCczNvOXJEUXBrZERGX0tTakh3cVUyYWVaRUNCUXloYm5KN1FEby03Q2JnckZ6TEpERFE0UWJHNlp5R1JCS0JDVDVKNTU3bDRwaXpFVTlJOEN6MG1HSWwwd1ZDWG5MYktCal82OHk2OHctVlhkOFZaV2hmTW1PejlDQ2ZsLWZfVnI3LVhQVThiekl3bWU5LXc?oc=5",
+   "datum": "2026-12-20T11:00:00+00:00",
+   "thema": "Roboter"
+  },
   {
    "titel": "„Autopilot gleich autonomes Fahren?“ Kalifornien bremst Tesla-Werbung aus",
    "quelle": "재경일보",
@@ -35,7 +42,7 @@
    "link": "https://weltstimme.com/technologie/engineai-zeigt-t800-mit-stehendem-dreifach-salto-in-beide-richtungen/",
    "datum": "2026-12-20T02:39:00+00:00",
    "thema": "Österreich",
-   "text": "EngineAI aus Shenzhen hat ein 23 Sekunden langes Video seines humanoiden Roboters T800 am 18. Dezember 2026 auf X veröffentlicht. Zu sehen sind stehende Dreifach-Salti nach hinten und vorne sowie eine 1.080-Grad-Drehung ohne Anlauf und Sicherungsseil. Das Unternehmen behauptet, der T800 sei der weltweit erste seriengefertigte, ausgewachsene humanoide Roboter mit diesem Sprung. Eine unabhängige Prüfung fehlt bislang."
+   "text": "Der chinesische Hersteller EngineAI aus Shenzhen hat ein 23 Sekunden langes Video veröffentlicht. Es zeigt den humanoiden Roboter T800 bei stehenden Dreifach-Salti nach hinten und vorne. Nach Angaben des Unternehmens ist der T800 der weltweit erste seriengefertigte, ausgewachsene humanoide Roboter mit diesem Können. Eine unabhängige Prüfung liegt bislang nicht vor. Offen bleibt, mit welchen Methoden die Bewegung erzeugt wurde."
   },
   {
    "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
@@ -128,6 +135,13 @@
    "titel": "Saugroboter-Angebote: Aktuelle Deals von Roborock, Dreame, Ecovacs und Co.",
    "quelle": "Netzwelt",
    "link": "https://www.netzwelt.de/schnaeppchen/195074-saugroboter-angebote.html",
+   "datum": "2026-12-19T09:22:00+00:00",
+   "thema": "Pflege und Alltag"
+  },
+  {
+   "titel": "Ecovacs-Angebote: Die besten Deals für Deebot, Winbot und GOAT im Überblick",
+   "quelle": "Netzwelt",
+   "link": "https://www.netzwelt.de/schnaeppchen/248791-ecovacs-angebote.html",
    "datum": "2026-12-19T09:22:00+00:00",
    "thema": "Pflege und Alltag"
   },
@@ -391,7 +405,7 @@
    "link": "https://www.krone.at/4418141",
    "datum": "2026-12-18T01:54:00+00:00",
    "thema": "Handel",
-   "text": "Im Skandal um geschmuggelte KI-Chips nach China streitet die US-Regierung. Handelsminister Howard Lutnick erwartet bald eine Anklage gegen die frühere Megaspeed-Managerin Alice Huang. Justizminister Todd Blanche widersprach ihm. Lutnick sagte, Nvidia-Chef Jensen Huang sei keine Gefahr für die nationale Sicherheit. Die Nvidia-Aktie stieg um zwölf Prozent. Sollten die Demokraten den Kongress übernehmen, wollen sie Untersuchungsausschüsse einsetzen."
+   "text": "Im Skandal um den Schmuggel von KI-Chips des Konzerns Nvidia nach China gibt es Streit in der US-Regierung. Handelsminister Howard Lutnick erwartete bei einer Senatsanhörung sehr bald eine Anklage gegen die frühere Megaspeed-Managerin Alice Huang. Justizminister Todd Blanche widersprach ihm. Lutnick entlastete Nvidia-Chef Jensen Huang. Die Nvidia-Aktie stieg um zwölf Prozent. Die Demokraten wollen nach ihrer Kongressmehrheit Untersuchungsausschüsse einrichten."
   },
   {
    "titel": "KI-Roboter-Boom 2027: Neue antizyklische Chancen",
@@ -679,7 +693,7 @@
    "link": "https://www.watson.ch/international/auto/152934306-cybercab-robotaxi-von-tesla-verirrt-sich-in-fussgaenger-zone-in-florida",
    "datum": "2026-12-17T01:24:00+00:00",
    "thema": "Selbstfahrend",
-   "text": "Ein fahrerloses Robotaxi des Herstellers Tesla ist in der Stadt Miami Beach im Bundesstaat Florida auf eine Strandpromenade für Fussgänger und Radfahrer gefahren. Nach Angaben eines Augenzeugen mussten Spaziergänger und Jogger ausweichen, bis ein Radfahrer sich dem Wagen in den Weg stellte und dieser anhielt. Ein Polizeisprecher sagte, der Vorfall hätte tragisch enden können. Tesla äusserte sich zunächst nicht."
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach in Florida auf eine Strandpromenade für Fussgänger geraten. Spaziergänger und Jogger mussten laut einem Augenzeugen ausweichen. Ein Radfahrer stellte sich in den Weg, dann hielt der Wagen an. Ein Polizeisprecher sagte, es hätte tragisch enden können. Tesla äusserte sich zunächst nicht. Die Polizei verlangte von Tesla eine Sperrung in den Karten."
   },
   {
    "titel": "Tesla-Robotaxi verirrte sich auf Strandpromenade",
@@ -713,17 +727,18 @@
    "thema": "Selbstfahrend"
   },
   {
+   "titel": "Teslas Cybercab-Robotaxi verirrt sich in Fussgänger-Promenade",
+   "quelle": "SWI swissinfo.ch",
+   "link": "https://www.swissinfo.ch/ger/teslas-cybercab-robotaxi-verirrt-sich-in-fussg%c3%a4nger-promenade/92556925",
+   "datum": "2026-12-16T23:09:00+00:00",
+   "thema": "Selbstfahrend",
+   "text": "Ein fahrerloses Cybercab-Robotaxi von Tesla ist in Miami Beach auf eine Strandpromenade für Fussgänger und Radfahrer geraten. Laut einem Augenzeugen mussten Spaziergänger ausweichen. Ein Radfahrer stellte sich in den Weg, der Wagen hielt an. Laut einem Polizeisprecher hätte es tragisch enden können. Tesla äußerte sich zunächst nicht. Die Polizei bat den Konzern, die Promenade zu sperren. Danach übernahm ein Mitarbeiter die Steuerung."
+  },
+  {
    "titel": "Teslas Robotaxi Cybercab verirrt sich auf Strandpromenade",
    "quelle": "Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHJqTkNGdmNjSDFTTDh2U1R6NzBWQURKT2R2UWJvSkwyVHhmd1d3OGxkRVNuWGJEQTl6SmdfWjh0TExrbklRbFZhT1pISnMwX3ZnbEQwSkh6V1U0Zld6dGZmVDFGTFdPMy0tTHdJZnl3X2lGVTlzUFZjUmNhSHlqeDZWLWVpTUFKOUk5dkNvTERWVE1ORUhQeWEzcW9jZVQyREE?oc=5",
    "datum": "2026-12-16T22:52:00+00:00",
-   "thema": "Selbstfahrend"
-  },
-  {
-   "titel": "Tesla-Robotaxi fährt in Miami auf Fußgängerpromenade",
-   "quelle": "Dosya Haber",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGZBcUthaUpSSHI0T2VBMERSc0pDR2ZDY0pPRmlIUnNwak1VbnFPYWVmS1c5TkE5dGVfWkRRU01yallCS3lNWjBJaXRTQUc2SFBaSUNxNHpTUVRzSFFoOER3QzdaaktKalViLXVmLXZPSFlEajJUSm5aSVZiYk82OFhwYVNpbld4bENtdXBnaVVQOWt5R2J6NE5kYW93Y3M?oc=5",
-   "datum": "2026-12-16T21:48:00+00:00",
    "thema": "Selbstfahrend"
   },
   {
@@ -771,6 +786,13 @@
    "thema": "Österreich"
   },
   {
+   "titel": "Künstliche Intelligenz: Trump zeigt sich nach Gespräch mit Xi offen für KI-Richtlinien",
+   "quelle": "ZEIT ONLINE",
+   "link": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-xi-jinping-china-ki-leitplanken-g20",
+   "datum": "2026-12-16T17:37:00+00:00",
+   "thema": "Handel"
+  },
+  {
    "titel": "Neue Absatzchancen für NVIDIA: USA und China signalisieren Entspannung im Chipkrieg",
    "quelle": "Hardwareluxx",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFV0TXRoSElSYlViWGI5Rzl6WDdzWTdSaTlNVERnQlJiV0hfc3BjOEl4bkFON3REN1pnSERnbGpXakYwNXNlLWlCOVN4QnpacnktRlg4ODRSOGpaMXNFNkRHYTdlREFhV0g3ZTJyNmtGc296QmIxUTJsZGZtZDJ3c0ZUQTlyU0xVRzgzLWxzelJuVTBwcks4OG9DWHktdERxZ29jY2VCUzVlb05jYk1GbU94SnBNeXYwRTd0T3lxT19iTUZrbE4yWWN3bWdwVTFtTm5RQmJxMzBwcVhHQmRsU3JRTnVkRWVpenpTTi1yWQ?oc=5",
@@ -796,13 +818,6 @@
    "titel": "Nvidia: Wie viel Wachstum ist ohne China überhaupt möglich?",
    "quelle": "wallstreetONLINE",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUhXTGhCcEgxZi1RR2dtU3VTaUIwem9wOGpQbUlRQkZNTWVYUENzc3ZhQzk5Y0hTa3laTG51a2FxSlppMWtteExoR0cta19rWlFEcVQyc3NEUjZLaVdnUzQ0cWgyTDY4YmEyNFJZN1BNV1RTTW8wX0NDcktQUElmZXMwVVFEd0FveHJ3dUdiUzVuZkdVUWxibjRTVTlFVEtSTVhtelBxQUZRT1BvVUdMc2Z1MFlqa2NiQ1E?oc=5",
-   "datum": "2026-12-16T16:59:00+00:00",
-   "thema": "Handel"
-  },
-  {
-   "titel": "Das Drama um Nvidia nimmt kein Ende",
-   "quelle": "wallstreetONLINE",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zX3lvQTNNSDFRY1p2a0VMTTVyYXpqakJ3bG9qOXdVWGU5VWRRUTVDM3dvZVJrWmNPRzVJYi1tNklsWHNWQ3VEOG9ucW12ZXd5M0VjcWlGSUkyck9vS2t5elJWM0VuREh0S1piTTZESkl4ZU5uejBwT2FsV245SkE?oc=5",
    "datum": "2026-12-16T16:59:00+00:00",
    "thema": "Handel"
   },
@@ -921,7 +936,8 @@
    "quelle": "VIENNA.AT",
    "link": "https://www.vienna.at/was-ging-im-gemeinderat-streit-um-budget-wohnen-und-soziales/11673920",
    "datum": "2026-12-16T02:57:00+00:00",
-   "thema": "Österreich"
+   "thema": "Österreich",
+   "text": "Im Wiener Gemeinderat ging es auch um geplante Rechenzentren. NEOS-Gemeinderat Stefan Gara argumentierte, Wien brauche klare Regeln und eine verlässliche digitale Infrastruktur. Die Grünen verwiesen auf den hohen Energie- und Wasserverbrauch und fragten, wer den Betrieb kontrolliert. Für ein geplantes Rechenzentrum in der Seestadt unterstützt die Wirtschaftsagentur Wien die Entwicklungsgesellschaft laut Debatte mit einer halben Million Euro."
   },
   {
    "titel": "Künstliche Intelligenz künftig von RTR beaufsichtigt",
@@ -1206,6 +1222,13 @@
    "thema": "Österreich"
   },
   {
+   "titel": "Autonomes Fahren: Europäer gespalten gegenüber Tesla-Software",
+   "quelle": "Elektroauto-News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFRTMUNMX0NYUTE2N2I0aDlRY0FxN1NlMFZoeXB1cFdWOG80M2J2TC1ROVE3Mk5aVjNmclNHRTE4Z1FiellxNHBTRU81UVFTTW03ajV0a0MyMnBxZkd2S3dBcUNSOW9sVnZRU2R4eHZNUVlINk5fdVZuMkpEME1SR0xYckhqNmppSFhobm1tSUZZYlZMb3RmZ0RLZmFXVk4yWmc?oc=5",
+   "datum": "2026-12-15T04:22:35+00:00",
+   "thema": "Selbstfahrend"
+  },
+  {
    "titel": "Nvidia setzt Lieferung von KI-Chips nach China aus",
    "quelle": "Kronen Zeitung",
    "link": "https://www.krone.at/4414788",
@@ -1220,13 +1243,6 @@
    "datum": "2026-12-15T02:11:00+00:00",
    "thema": "Handel",
    "text": "Nvidia setzt nach Angaben von Insidern die Lieferung mehrerer KI-Chips nach China aus. Betroffen seien Produkte, die nicht unter die US-Exportkontrollen fallen. ByteDance, Alibaba und Tencent hatten laut Reuters im Oktober mehr als drei Millionen RTX-Pro-5500-Einheiten im Gesamtlistenpreis von über 35 Milliarden Dollar bestellt. Gründe und Dauer der Aussetzung wurden nicht genannt. Nvidia war zunächst nicht erreichbar."
-  },
-  {
-   "titel": "Tesla Cybercab: Elektroautobauer will autonomes Fahren stärken",
-   "quelle": "watson",
-   "link": "https://www.watson.ch/international/auto/803270079-tesla-cybercab-elektroautobauer-will-autonomes-fahren-staerken",
-   "datum": "2026-12-15T00:10:00+00:00",
-   "thema": "Selbstfahrend"
   },
   {
    "titel": "Tesla Charging kündigt zwei private Supercharger für Robotaxis in Austin an",
